@@ -3,8 +3,8 @@
 Status: `draft`. Direct run, unreviewed. Evidence type: AI-inferred from measured captures of the reference site.
 
 ## Open it
-Open `index.html` in a browser. No server and no install needed.
-Pages: `index`, `about`, `fun` (Pet projects), `talks`, and 4 pages in `case-study/`.
+Open `home.html` in a browser. No server and no install needed.
+Pages: `home`, `about`, `fun` (Pet projects), `talks`, and 4 pages in `case-study/`.
 
 ## Rebuild
 `node build.mjs` regenerates all 8 pages. Page content lives in the constants at the top of `build.mjs` (`ME`, `WORK`, `APPS`, `POSTS`, `TALKS`, `WRITINGS`, `PLAY`, `JOURNEY`, `VALUES`, `CASES`).

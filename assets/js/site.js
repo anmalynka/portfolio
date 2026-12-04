@@ -57,7 +57,7 @@
 
   /* on the home page the pill follows "Recent work": on click, on hash change and while scrolling */
   const workEl = document.getElementById('work');
-  const isHome = current === 'home' && workEl && /(^|\/)(index\.html)?$/.test(location.pathname);
+  const isHome = current === 'home' && workEl && /(^|\/)(home\.html)?$/.test(location.pathname);
   if (isHome) {
     const setKey = (key) => {
       if (key === current) return;
@@ -139,11 +139,11 @@
   };
   hashGo(); addEventListener('hashchange', hashGo);
   document.addEventListener('click', (e) => {
-    const a = e.target.closest('a[href^="#"], a[href*="index.html#"]');
+    const a = e.target.closest('a[href^="#"], a[href*="home.html#"]');
     if (!a) return;
     const h = a.getAttribute('href').split('#')[1];
     const t = h && document.getElementById(h);
-    if (t && (a.getAttribute('href').startsWith('#') || /index\.html|\/$/.test(location.pathname))) {
+    if (t && (a.getAttribute('href').startsWith('#') || /home\.html|\/$/.test(location.pathname))) {
       e.preventDefault(); history.pushState(null, '', '#' + h);
       scrollTo({ top: t.getBoundingClientRect().top + scrollY - 70, behavior: 'smooth' });
     }

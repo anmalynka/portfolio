@@ -124,14 +124,14 @@ const JOURNEY = [
 /* ====================================================================
    2. PARTIALS
    ==================================================================== */
-const NAV = [['home', 'Home', 'index.html'], ['work', 'Recent work', 'index.html#work'], ['about', 'About', 'about.html'], ['fun', 'Pet projects', 'fun.html'], ['talks', 'Talks', 'talks.html']];
+const NAV = [['home', 'Home', 'home.html'], ['work', 'Recent work', 'home.html#work'], ['about', 'About', 'about.html'], ['fun', 'Pet projects', 'fun.html'], ['talks', 'Talks', 'talks.html']];
 
 const navHtml = (p, cls = '') => `<nav class="nav ${cls}" aria-label="${cls ? 'Primary, floating' : 'Primary'}"><div class="nav__in"><span class="nav__dot"></span>${NAV.map(([k, l, h]) => `<a data-key="${k}" href="${p}${h}"${k === '__cur' ? '' : ''}>${l}</a>`).join('')}</div></nav>`;
 
 const header = (p, cur) => `
 <header class="site-header">
   <div class="site-header__row">
-    <a class="brand" href="${p}index.html" aria-label="${ME.name} — home"><span class="brand__avatar"><svg class="brand__rasp" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7C10.3 4.6 7.6 4.5 6.4 5.7 8 7.2 10.5 7.6 12 7zM12 7c1.7-2.4 4.4-2.5 5.6-1.3C16 7.2 13.5 7.6 12 7z" fill="#8be28f"/><path d="M12 7.2L12.8 4.2" stroke="#8be28f" stroke-width="1.2" stroke-linecap="round"/><g fill="#ff4d6d" stroke="#c9184a" stroke-width=".6"><circle cx="8.4" cy="10" r="2.7"/><circle cx="12" cy="9.6" r="2.7"/><circle cx="15.6" cy="10" r="2.7"/><circle cx="6.9" cy="13.3" r="2.7"/><circle cx="10.4" cy="13" r="2.7"/><circle cx="13.6" cy="13" r="2.7"/><circle cx="17.1" cy="13.3" r="2.7"/><circle cx="8.6" cy="16.5" r="2.7"/><circle cx="12" cy="16.3" r="2.7"/><circle cx="15.4" cy="16.5" r="2.7"/><circle cx="10.6" cy="19.4" r="2.5"/><circle cx="13.4" cy="19.4" r="2.5"/></g><g fill="#fff" opacity=".5"><circle cx="7.6" cy="9.2" r=".7"/><circle cx="11.2" cy="8.8" r=".7"/><circle cx="14.8" cy="9.2" r=".7"/><circle cx="6.1" cy="12.5" r=".7"/><circle cx="9.6" cy="12.2" r=".7"/></g></svg></span><span class="brand__name">${ME.name.split(" ")[0]}<br>${ME.name.split(" ").slice(1).join(" ")}</span></a>
+    <a class="brand" href="${p}home.html" aria-label="${ME.name} — home"><span class="brand__avatar"><svg class="brand__rasp" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7C10.3 4.6 7.6 4.5 6.4 5.7 8 7.2 10.5 7.6 12 7zM12 7c1.7-2.4 4.4-2.5 5.6-1.3C16 7.2 13.5 7.6 12 7z" fill="#8be28f"/><path d="M12 7.2L12.8 4.2" stroke="#8be28f" stroke-width="1.2" stroke-linecap="round"/><g fill="#ff4d6d" stroke="#c9184a" stroke-width=".6"><circle cx="8.4" cy="10" r="2.7"/><circle cx="12" cy="9.6" r="2.7"/><circle cx="15.6" cy="10" r="2.7"/><circle cx="6.9" cy="13.3" r="2.7"/><circle cx="10.4" cy="13" r="2.7"/><circle cx="13.6" cy="13" r="2.7"/><circle cx="17.1" cy="13.3" r="2.7"/><circle cx="8.6" cy="16.5" r="2.7"/><circle cx="12" cy="16.3" r="2.7"/><circle cx="15.4" cy="16.5" r="2.7"/><circle cx="10.6" cy="19.4" r="2.5"/><circle cx="13.4" cy="19.4" r="2.5"/></g><g fill="#fff" opacity=".5"><circle cx="7.6" cy="9.2" r=".7"/><circle cx="11.2" cy="8.8" r=".7"/><circle cx="14.8" cy="9.2" r=".7"/><circle cx="6.1" cy="12.5" r=".7"/><circle cx="9.6" cy="12.2" r=".7"/></g></svg></span><span class="brand__name">${ME.name.split(" ")[0]}<br>${ME.name.split(" ").slice(1).join(" ")}</span></a>
     ${navHtml(p)}
     <div class="site-header__actions">
       <a class="btn btn--hdr" href="${ME.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${svg('linkedin', 'icon')}<span>LinkedIn</span></a>
@@ -146,7 +146,7 @@ ${navHtml(p, 'nav--bar')}
 const footer = (p) => `
 <footer class="site-footer" id="contact">
   <div class="wrap"><div class="surface">
-    <div><h2>Navigation</h2><div class="foot-list"><a href="${p}index.html#work">Recent work</a><a href="${p}about.html">About me</a><a href="${p}fun.html">Pet projects</a><a href="#contact">Contact</a></div></div>
+    <div><h2>Navigation</h2><div class="foot-list"><a href="${p}home.html#work">Recent work</a><a href="${p}about.html">About me</a><a href="${p}fun.html">Pet projects</a><a href="#contact">Contact</a></div></div>
     <div><h2>Links</h2><div class="foot-list"><a href="${ME.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">Github</a><a href="https://medium.com/@uxraspberry" target="_blank" rel="noopener">Medium</a></div></div>
   </div>
   <div class="legal"><p>Design, writing, and code © 2026 ${ME.name}. All rights reserved.</p></div></div>
@@ -175,7 +175,7 @@ const chips = '<div class="chips"><span class="chip">Growth Design</span><span c
 const pages = {};
 
 /* ---------- HOME ---------- */
-pages['index.html'] = page({ title: `${ME.name} | ${ME.role} Portfolio`, nav: 'home', body: `
+pages['home.html'] = page({ title: `${ME.name} | ${ME.role} Portfolio`, nav: 'home', body: `
 <!--HEADER-->
 <main>
 <section class="wrap first">
@@ -503,12 +503,12 @@ const caseBody = (c) => {
   ${toc}
   <section class="wrap case-layout"><article class="article">
     ${secs.map((s) => `<h${topIds.has(s.id) ? 2 : 3} id="${s.id}">${esc(s.h)}</h${topIds.has(s.id) ? 2 : 3}>${renderItems(s.items, c.title)}`).join('\n    ')}
-    <div class="case-next"><a class="btn btn--green" href="../index.html#work">${svg('back')} Back to all projects</a></div>
+    <div class="case-next"><a class="btn btn--green" href="../home.html#work">${svg('back')} Back to all projects</a></div>
   </article></section></div>`;
   const gate = LOCKED.has(c.key) ? `
   <form class="gate" data-gate="${c.key}" novalidate>
     <div class="gate__card">
-      <a class="gate__back" href="../index.html#work">${svg('back')} Back</a>
+      <a class="gate__back" href="../home.html#work">${svg('back')} Back</a>
       <div class="gate__box">
         <svg class="lock" viewBox="0 0 240 200" aria-hidden="true"><path class="shackle" d="M82 80V56c0-26 76-26 76 0v26" fill="none" stroke="#02594e" stroke-width="16" stroke-linecap="round"/><g class="body"><rect x="42" y="72" width="156" height="118" rx="26" fill="#fff" stroke="#02594e" stroke-width="10"/><circle cx="120" cy="124" r="14" fill="#02594e"/><rect x="114" y="130" width="12" height="28" rx="6" fill="#02594e"/></g></svg>
         <h1>This one's locked.</h1>
