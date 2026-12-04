@@ -404,7 +404,7 @@ main > section { margin-bottom: 40px; }
 .legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 20px 8px 0; font: 400 13px/1.5 var(--sans); color: rgba(60, 70, 110, .6); }
 
 /* ---------- ABOUT ---------- */
-.about-hero { padding: 24px; }
+.about-hero { display: flex; flex-direction: column; padding: 24px; }
 .about-hero h1 { font: 700 44px/1 var(--display); letter-spacing: -.045em; color: var(--primary); }
 .about-hero h1 span { display: block; }
 .about-grid { display: grid; gap: 28px; margin-top: 24px; }
@@ -419,6 +419,9 @@ main > section { margin-bottom: 40px; }
 .edu span { font: 400 15px var(--sans); color: var(--ink); }
 .about-aside { margin-top: 28px; display: grid; gap: 28px; }
 .about-hero .prose-serif { margin-top: 24px; }
+.about-hero h1 { order: 0; }
+.about-hero .about-aside { order: 1; }
+.about-hero .prose-serif { order: 2; }
 @media (min-width: 1024px) {
   .about-hero { display: grid; grid-template-columns: minmax(0, 1fr) 420px; column-gap: 40px; align-items: start; padding: 40px; }
   .about-hero h1 { font-size: 64px; grid-column: 1; }

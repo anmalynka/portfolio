@@ -157,7 +157,6 @@ const page = ({ title, nav, p = '', body, bodyClass = '' }) => `<!DOCTYPE html>
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
-<meta name="description" content="Portfolio replica — placeholder content.">
 <link rel="stylesheet" href="${p}assets/css/site.css">
 </head>
 <body data-nav="${nav}" class="${bodyClass}">
