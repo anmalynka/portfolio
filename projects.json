@@ -1,0 +1,1415 @@
+[
+  {
+    "key": "skills",
+    "title": "Skills mapping environment / API",
+    "thumb": "assets/img/skills/thumb.png",
+    "source": "https://malynkadesign.super.site/skills-mapping-environment-api",
+    "page": true,
+    "tag": "Product design",
+    "lead": [
+      "The primary purpose of the system is to unify the experience of different user groups in the authoring skill taxonomy."
+    ],
+    "meta": [
+      "Participated for: 26 months",
+      "Client: USA"
+    ],
+    "hero": "assets/img/skills/01.png",
+    "sections": [
+      {
+        "h": "Goals",
+        "level": 2,
+        "items": [
+          {
+            "p": "The skills mapping project was focused on creating an environment for skills management in an organisation. The key user group was focused on adding and editing the structure, but also other systems were users by integrating data through API."
+          },
+          {
+            "ol": [
+              "Creation of a functional multi-graph for skills representation",
+              "Work with the existing skills structure to enrich and enhance",
+              "Create an environment for editors to simplify the existing process"
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Challenges",
+        "level": 2,
+        "items": [
+          {
+            "p": "The design of a skills mapping enterprise project can be challenging due to its complexity, particularly with a large number of skill node relations and types. This complexity can pose difficulties in accurately mapping and visualising the skills and competencies within an organisation. A multi-graph approach, which includes multiple connection types, node types, and layouts became a challenge in the process of validating solutions and UX decisions. A big number of user roles and permissions types in the system increased the limitations and functionality cross."
+          },
+          {
+            "p": "For me personally, the biggest challenge was to understand the process behind all skill connections."
+          }
+        ]
+      },
+      {
+        "h": "Design Activities",
+        "level": 2,
+        "items": [
+          {
+            "ul": [
+              "New navigation and information architecture were defined",
+              "End-user research (user surveys and interviews)",
+              "A new onboarding and educating process for the application was created to decrease the learning curve",
+              "Brainstorming ad-hoc workshops",
+              "Maintaining the current application",
+              "Adjustment and redesign according to Google Analytics data",
+              "Consistency check with child applications"
+            ]
+          },
+          {
+            "img": "assets/img/skills/02.png"
+          }
+        ]
+      },
+      {
+        "h": "Process",
+        "level": 2,
+        "items": [
+          {
+            "p": "Work on the project was done in terms of the hybrid Scrum process. The project itself was a mix of service and product approaches, so feature planning and scope were built with high-end user involvement. For the design team, I built a Kanban-based design process with an emphasis on regular research periods, end-user testing, and bi-weekly engagement sessions for brainstorming with stakeholders. Interesting fact: due to the advanced design system that was reused from the parental platform, wireframing was almost excluded from the process, and replaced by the creation of charts and full mid-fidelity visual prototypes."
+          },
+          {
+            "img": "assets/img/skills/03.png"
+          }
+        ]
+      },
+      {
+        "h": "End-user research",
+        "level": 2,
+        "items": [
+          {
+            "p": "One of the specifics of the project was its target audience. The visual interface of the product had around 50 regular users and 200 occasional users, as the main value was in taxonomy (back-end), which was reused as an API by other products, and in this dimension, the number of users was around 60k."
+          },
+          {
+            "p": "So, most of the functionality was tailored to the specific, well-known group of users, and regular interviews, testing, and feedback sessions were applied."
+          },
+          {
+            "img": "assets/img/skills/04.png"
+          }
+        ]
+      },
+      {
+        "h": "Data-driven approach",
+        "level": 2,
+        "items": [
+          {
+            "p": "For tracking progress and measuring KPIs, almost every new feature created scenarios and metrics. Google Analytics was involved in really understanding the goals of the users."
+          },
+          {
+            "img": "assets/img/skills/05.png"
+          }
+        ]
+      },
+      {
+        "h": "Achievements",
+        "level": 2,
+        "items": [
+          {
+            "p": "The product is very iterative, so it will be improved and enhanced for quite a while."
+          },
+          {
+            "ul": [
+              "Initial stage: allowed to create a multi-graph for reviewing skills and relations between them (currently, the project has more than 7 relation types).",
+              "Editor's stage followed by the creation of a multi-graph with a goal of improving the flows for editors. We found out during research that the initial understanding of skills mapping as a graph was not exactly useful, so we moved to work with more table and board-like solutions."
+            ]
+          },
+          {
+            "img": "assets/img/skills/06.gif"
+          },
+          {
+            "img": "assets/img/skills/07.png"
+          }
+        ]
+      }
+    ],
+    "pills": [
+      "Web app",
+      "Enterprise",
+      "Data-heavy",
+      "End-user research",
+      "API",
+      "Data-driven"
+    ]
+  },
+  {
+    "key": "aggregator",
+    "title": "Aggregator website for hiring contractors",
+    "thumb": "assets/img/aggregator/thumb.png",
+    "source": "https://malynkadesign.super.site/aggregator-website-for-hiring-contractors",
+    "page": true,
+    "tag": "Product design & UX research",
+    "lead": [
+      "The project was an aggregator platform for masters, contractors, and those who wanted to get a renovation. The challenge was to create a platform that would bring together these different stakeholders and enable them to efficiently collaborate and find the right fit for their project needs."
+    ],
+    "meta": [
+      "Participated for: 3 months",
+      "Client: Ukraine"
+    ],
+    "hero": "assets/img/aggregator/01.png",
+    "sections": [
+      {
+        "h": "Goals",
+        "level": 2,
+        "items": [
+          {
+            "p": "Rem-In is a startup platform connecting users-customers and users-masters who offer repair services. Rem-In allows customers to find fine repairmen team, make sure that they’re the right ones, and at the same time create a place for masters to show their portfolio and advertise themselves to find a customer. Goals included:"
+          },
+          {
+            "ol": [
+              "Understanding users to ensure that the platform can be introduced and monetised",
+              "Designing a simple but valuable solution for the product",
+              "Deep market understanding"
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Challenges",
+        "level": 2,
+        "items": [
+          {
+            "p": "This project involved both qualitative and quantitative research methods, including interviews, surveys, and competitor analysis. Aggregator was not a familiar tool in its general sense, but also complex to understand, as stakeholders needed a clearer vision, and wanted to start a development process ASAP."
+          }
+        ]
+      },
+      {
+        "h": "Discovery",
+        "level": 2,
+        "items": []
+      },
+      {
+        "h": "Kick-off",
+        "level": 3,
+        "items": [
+          {
+            "p": "During the discovery, the period has held a meeting to determine project goals, pain points, and stakeholders’ expectations. Based on the session with clients, a roadmap, timeline, and brief."
+          }
+        ]
+      },
+      {
+        "h": "Competitor analysis",
+        "level": 3,
+        "items": [
+          {
+            "p": "The start-up had a unique idea and some of the functionality, but overall, the concept of a similar platform wasn’t new, so the analysis of direct and indirect competitors on the market was done for apps and websites. Looked for Ukrainian and foreign companies that offer similar services and connect masters and customers."
+          }
+        ]
+      },
+      {
+        "h": "Personas JTBD",
+        "level": 3,
+        "items": [
+          {
+            "p": "Based on research and interviews, creating 2 personas: customer and master (or company) helped to determine the motivation and main frustration points for each kind of user. For some of the generic functions that didn’t have a very specific persona, the JTBD approach was used as the most efficient."
+          },
+          {
+            "img": "assets/img/aggregator/02.png"
+          }
+        ]
+      },
+      {
+        "h": "Research",
+        "level": 2,
+        "items": []
+      },
+      {
+        "h": "Interviews and surveys",
+        "level": 3,
+        "items": [
+          {
+            "p": "Based on the initial brief and communication with stakeholders, several hypotheses were defined, which were verified during interview sessions. Based on the unified script, I conducted several interviews with potential users and did the survey for both groups of personas. In the surveys, 83 people participated, which allowed for the revealing of some interesting and important insights that helped improve personas."
+          },
+          {
+            "img": "assets/img/aggregator/03.png"
+          }
+        ]
+      },
+      {
+        "h": "Information Architecture",
+        "level": 3,
+        "items": [
+          {
+            "p": "Even though that initial project was just an MVP with very limited functionality, it created Ian A for future development and separated website navigation into 7 categories."
+          },
+          {
+            "img": "assets/img/aggregator/04.png"
+          }
+        ]
+      },
+      {
+        "h": "Wireframing",
+        "level": 2,
+        "items": []
+      },
+      {
+        "h": "Wireframes",
+        "level": 3,
+        "items": [
+          {
+            "p": "Based on the insights gained from the research, we created a series of wireframes to visualise the proposed design and user flows. These wireframes were then tested with users to gather feedback and make any necessary changes."
+          },
+          {
+            "p": "Defined low and high-fidelity prototypes for the user and stakeholders’ testing, and for the usability evaluation."
+          },
+          {
+            "p": "Wireframes were made by different designers and merged into one prototype for testing, which allowed us to speed up the process and work iteratively for improvements."
+          },
+          {
+            "p": "With the wireframes finalised, I moved on to the visual design phase, where I created a visual identity for the platform and worked to create an aesthetically pleasing and user-friendly interface. I collaborated closely with stakeholders and subject matter experts to ensure that the final solution met the needs of all stakeholders."
+          }
+        ]
+      },
+      {
+        "h": "Visual style",
+        "level": 3,
+        "items": [
+          {
+            "p": "Based on the mood board and the request of the client, we have defined 3 colour themes and style samples. For the selected one,d two versions of visual design were created- one light for MVP, having components set in the dark for future implementation. For the styles selected, a style guide for existing pages was created, and simple samples of advanced components, so that the project may be expanded from MVP later. During my participation, the product wasn't fully finished, so the main visual artefact was wireframes."
+          },
+          {
+            "img": "assets/img/aggregator/05.png"
+          }
+        ]
+      },
+      {
+        "h": "Achievements",
+        "level": 2,
+        "items": [
+          {
+            "p": "The final solution was a comprehensive platform that was optimised for ease of use, efficiency, and clarity. It brought together masters, contractors, and those who wanted to get a renovation, enabling them to collaborate and find the right fit for their project needs. The platform received positive feedback from users and stakeholders alike."
+          },
+          {
+            "img": "assets/img/aggregator/06.png"
+          }
+        ]
+      }
+    ],
+    "pills": [
+      "Responsive web",
+      "Marketplace",
+      "Discovery",
+      "User research",
+      "Wireframes",
+      "Visual style"
+    ]
+  },
+  {
+    "key": "fintech",
+    "title": "AI-powered Fintech product for fin-managers",
+    "thumb": "assets/img/fintech/thumb.png",
+    "source": "https://malynkadesign.super.site/fintech-product-for-financial-managers",
+    "page": true,
+    "tag": "",
+    "lead": [
+      "The fintech company had extensive experience in the market and a large variety of product functionality. It focused on financial managers but also offered solutions for household investment management and ManCo.",
+      "Disclaimer: Data and styles are replaced for privacy. If the UI looks a little unbalanced, or some elements are not contrasted, it may be due to the bulk update of the styles."
+    ],
+    "meta": [],
+    "hero": "assets/img/fintech/01.png",
+    "sections": [
+      {
+        "h": "Activities",
+        "level": 2,
+        "items": [
+          {
+            "p": "The redesign of the fintech product for private debt and financial managers was aimed at addressing the challenges posed by the outdated and complex user interface."
+          },
+          {
+            "ul": [
+              "Updated website styling to match new branding in light and dark colour schemes.",
+              "Conducted a comprehensive UX audit of the product,t including pattern review, guideline checks, accessibility assessment, heuristic evaluation, responsiveness verification, and flow testing.",
+              "Redesigned core workflows (~80% of the system) with improved navigation and UI.",
+              "Created a design library and components, including documentation for scalable reuse.",
+              "Produced marketing and sales materials aligned with the new visual identity."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Challenges",
+        "level": 2,
+        "items": [
+          {
+            "p": "The biggest challenge for the product was the complexity of the system. The system was complex due to the variety of workflows and a large number of functionalities, but that's what also made it difficult to use and understand, requiring a high level of technical knowledge to navigate or much more time than expected. In addition, based on this, some workflows were inefficient; the system required a large number of steps to complete tasks, reducing efficiency and productivity."
+          },
+          {
+            "p": "And as a personal challenge, the challenging nature of the domain, as I did not have either professional or educational experience in financial products of this kind, the whole process of understanding users and providing the best solution was complicated."
+          }
+        ]
+      },
+      {
+        "h": "UX Audit",
+        "level": 2,
+        "items": [
+          {
+            "p": "The objective of the audit was to understand the complexity of the existing system and the state of its workflows."
+          },
+          {
+            "p": "The system was reviewed based on:"
+          },
+          {
+            "ul": [
+              "workflows",
+              "accessibility",
+              "usability heuristics",
+              "UI principles and best practices"
+            ]
+          },
+          {
+            "p": "UX audit was limited to an assessment of a generic interface, without involving users. Based on my findings, I created a detailed report that included recommendations for improving the system. The report highlighted areas for improvement in terms of usability, accessibility, data visualisation, and efficiency. I also presented the report to stakeholders, explaining the findings and offering insights into how the system could be improved."
+          },
+          {
+            "p": "The report was well-received and provided a valuable starting point for the redesign project. It helped stakeholders to better understand the challenges faced by users and provided a clear roadmap for improving the overall user experience."
+          },
+          {
+            "img": "assets/img/fintech/02.png"
+          }
+        ]
+      },
+      {
+        "h": "Research",
+        "level": 2,
+        "items": [
+          {
+            "p": "When the redesign process was agreed upon with stakeholders, I proceeded with research activities. And the biggest attention was paid to the competition. Due to being a domain-specific, almost niche tool, it was not a brainer to find competitors. I conducted a thorough competitor analysis to understand the landscape of similar fintech systems, evaluated the user experience of these systems, and compared their features, workflows, and data visualisation techniques to the existing fintech system."
+          },
+          {
+            "p": "Another challenge that I faced at this stage also occurred due to the project being specific, so my usual process of competitor analysis was adjusted as I couldn't get direct access to many of the competitors’ products in the relatively short timeframe I had."
+          }
+        ]
+      },
+      {
+        "h": "AI integration in the workflows",
+        "level": 2,
+        "items": [
+          {
+            "p": "To enhance the fintech platform, I led the design of the integration of AI capabilities for automating data extraction, document classification, matching, and user assistance. The project tackled the challenge of highly heterogeneous financial documents, which are non-standardised and contain millions of terms and attributes, where even a small error could cascade across multiple reports, covenants, and risk assessments. I collaborated closely with data scientists to define AI use cases and design models capable of accurately parsing and categorising documents while maintaining reliability. On the UX side, I crafted interactive patterns for AI-assisted workflows, including inline explanations, suggestions, and error flags, ensuring outputs were both actionable and interpretable for financial managers. Usability testing with SMEs validated that the AI support improved efficiency and decision-making, while also allowing verification and correction of outputs to ensure compliance and accuracy. This integration laid the foundation for scaling the platform to handle diverse financial documents and sub-domains while maintaining trust and minimising risk."
+          },
+          {
+            "ul": [
+              "Enable automated parsing and categorisation of diverse, non-standardised financial documents.",
+              "Support matching of extracted data across multiple reports and modules.",
+              "Assist users with recommendations, error detection, and workflow guidance.",
+              "Maintain high accuracy, as even small mistakes can cascade across reports, covenants, and risk assessments."
+            ]
+          },
+          {
+            "img": "assets/img/fintech/03.png"
+          }
+        ]
+      },
+      {
+        "h": "Product redesign",
+        "level": 2,
+        "items": [
+          {
+            "p": "With the information architecture reworked and refined, the next step was to redesign the fintech product. This was a long and complex process, given a large number of flows and pages that needed to be designed."
+          },
+          {
+            "p": "I started by creating a UI kit for the system to enhance the process. The company already had a great style guide and styling guidelines, so they were just enhanced for accessibility matters. The redesign process also involved a focus on data visualisation (mostly table data and charts) to ensure that users could easily understand the complex financial data they were presented with."
+          },
+          {
+            "p": "Throughout the redesign process, I collaborated closely with stakeholders and subject matter experts to ensure that the final solution met the needs of all stakeholders. This involved ongoing communication and iteration."
+          },
+          {
+            "img": "assets/img/fintech/04.png"
+          }
+        ]
+      },
+      {
+        "h": "Documentation",
+        "level": 2,
+        "items": [
+          {
+            "p": "In addition to the redesign work, a significant amount of documentation was also created during the project. This included a comprehensive UI kit, which outlined the visual design language, colour palette, typography, and other design elements that would be used throughout the system."
+          },
+          {
+            "p": "The UI specs provided detailed information on the design of components. The UX specs, on the other hand, focused on the usability and interaction principles that would guide the redesign."
+          },
+          {
+            "p": "These documents were a crucial part of the redesign when the project moved to the development stage, providing a clear and comprehensive guide for development, as well as a reference for future design work. They ensured that the redesign would be implemented consistently and effectively, while also providing a foundation for future design work."
+          },
+          {
+            "img": "assets/img/fintech/05.png"
+          }
+        ]
+      },
+      {
+        "h": "Achievements",
+        "level": 2,
+        "items": [
+          {
+            "p": "The final solution was a comprehensive redesign of the fintech product, optimised for ease of use, efficiency, and clarity. It represented a significant improvement over the original system and received positive feedback from users and stakeholders alike."
+          },
+          {
+            "img": "assets/img/fintech/06.png"
+          }
+        ]
+      }
+    ],
+    "pills": [
+      "Web app",
+      "AI-powered",
+      "UX audit",
+      "User research",
+      "Redesign",
+      "Fintech"
+    ]
+  },
+  {
+    "key": "seismic",
+    "title": "No-code workflow builder for Seismic engineers",
+    "thumb": "assets/img/seismic/thumb.png",
+    "source": "https://malynkadesign.super.site/fintech-product-for-financial-managers-1",
+    "page": true,
+    "tag": "",
+    "lead": [
+      "Built a seismic analysis platform from scratch, progressing from POC → MVP → full product, integrating advanced industry algorithms to deliver actionable insights and interactive visualisations for engineers and analysts. The project combined complex technical workflows with scalable UX design to support decision-making and collaboration across seismic teams."
+    ],
+    "meta": [],
+    "hero": "assets/img/seismic/01.png",
+    "sections": [
+      {
+        "h": "Goals",
+        "level": 2,
+        "items": [
+          {
+            "p": "Flagship project aimed to combine leading seismic analysis algorithms into a unified platform for insights and visualisations. Key objectives:"
+          },
+          {
+            "ul": [
+              "Understand the complex workflows of seismic engineers and SMEs.",
+              "Define system requirements and essential features for effective seismic analysis.",
+              "Create detailed user personas representing various roles and responsibilities.",
+              "Ensure scalable collaboration and design processes adaptable to evolving priorities.",
+              "Deliver a proof of concept demonstrating feasibility and business value."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Challenges",
+        "level": 2,
+        "items": [
+          {
+            "p": "Seismic analysis is a highly technical domain requiring precision and domain expertise. Several challenges shaped the project:"
+          },
+          {
+            "ul": [
+              "Competitor analysis was complex as most existing solutions were partial or indirect (e.g., no-code tools).",
+              "The product was new and flagship, meaning workflows were flexible and priorities shifted rapidly, requiring adaptive processes.",
+              "Balancing scalable design and documentation with the dynamic nature of a start-up-like environment."
+            ]
+          },
+          {
+            "img": "assets/img/seismic/02.png"
+          }
+        ]
+      },
+      {
+        "h": "Design Activities",
+        "level": 2,
+        "items": [
+          {
+            "ul": [
+              "Defined navigation and information architecture for complex workflows.",
+              "Conducted end-user research, including surveys and interviews with seismic engineers.",
+              "Facilitated workshops and ad-hoc brainstorming sessions with stakeholders.",
+              "Designed and validated new solutions through iterative prototyping.",
+              "Created comprehensive documentation for developers, designers, and stakeholders.",
+              "Reused an existing design system for consistency and efficiency."
+            ]
+          },
+          {
+            "img": "assets/img/seismic/03.png"
+          }
+        ]
+      },
+      {
+        "h": "Process",
+        "level": 2,
+        "items": [
+          {
+            "p": "Conducted a Discovery phase to understand seismic processes and gather requirements. Collaborated closely with stakeholders to align user goals with business objectives."
+          },
+          {
+            "ul": [
+              "Planned and executed usability studies to observe interactions and refine workflows.",
+              "Delivered a proof of concept, validated iteratively to ensure feasibility and stakeholder buy-in."
+            ]
+          },
+          {
+            "img": "assets/img/seismic/04.png"
+          }
+        ]
+      },
+      {
+        "h": "Metrics and data",
+        "level": 2,
+        "items": [
+          {
+            "ul": [
+              "Collected qualitative and quantitative insights to inform design decisions.",
+              "Used testing data to optimise workflows and improve feature prioritisation.",
+              "Metrics and feedback-informed iterative refinements aligned the product with user expectations."
+            ]
+          },
+          {
+            "img": "assets/img/seismic/05.png"
+          }
+        ]
+      },
+      {
+        "h": "AI-powered design delivery",
+        "level": 2,
+        "items": [
+          {
+            "p": "This was the delivery process with AI-powered design. I created a multi-layered AI design workflow to compress the product lifecycle and bridge gaps in team structure:"
+          },
+          {
+            "ul": [
+              "Acted as a Business Analyst by leveraging AI agents to synthesise complex requirements, conduct market research, and generate comprehensive documentation and Jira user stories, ensuring technical clarity for the engineering team.",
+              "Utilised AI-driven development tools to build functional UI improvements directly within the codebase, allowing for high-fidelity testing of interactions that static mocks cannot capture.",
+              "Integrated Figma AI capabilities to accelerate the exploration phase, moving from abstract ideas to validated concepts at 2x velocity while maintaining high design standards.",
+              "Delivered all final specs via Figma."
+            ]
+          },
+          {
+            "img": "assets/img/seismic/ai-delivery.png"
+          }
+        ]
+      },
+      {
+        "h": "Achievements",
+        "level": 2,
+        "items": [
+          {
+            "ul": [
+              "Delivered a validated proof of concept demonstrating technical feasibility and business value.",
+              "Created a scalable, documented design system to support future product growth.",
+              "Improved collaboration and design efficiency through structured workflows and clear documentation."
+            ]
+          },
+          {
+            "img": "assets/img/seismic/06.gif"
+          },
+          {
+            "split": {
+              "a": "assets/img/seismic/07a.png",
+              "b": "assets/img/seismic/07b.png",
+              "tag": "↑ Product presentations"
+            }
+          }
+        ]
+      }
+    ],
+    "demo": {
+      "href": "https://vimeo.com/1242979874/0c509d60eb?share=copy&fl=sv&fe=ci",
+      "label": "Watch the demo on Vimeo"
+    },
+    "pills": [
+      "Web app",
+      "Desktop",
+      "No-code builder",
+      "Data visualisation",
+      "AI-powered delivery",
+      "Enterprise",
+      "POC to product"
+    ]
+  },
+  {
+    "key": "workforce",
+    "title": "Workforce management enterprise tool",
+    "thumb": "assets/img/workforce/thumb.png",
+    "source": "https://malynkadesign.super.site/workforce-management-enterprise-tool",
+    "page": true,
+    "tag": "Product design, user research",
+    "lead": [
+      "As a UX Designer with expertise in data visualisation projects, I was tasked with creating a data visualisation solution for a large enterprise's workforce management. The objective was to provide stakeholders with real-time insights into the company's workforce, including scheduling, attendance, and capacity utilisation."
+    ],
+    "meta": [
+      "Participated for 9 months",
+      "Client: USA, worldwide"
+    ],
+    "hero": "assets/img/workforce/01.png",
+    "sections": [
+      {
+        "h": "Goals",
+        "level": 2,
+        "items": [
+          {
+            "p": "Due to being a part of a large 50k+ employees company, the infrastructure system was meant to improve managers’ workflow and speed up the process of finding churn or vulnerabilities in team compositions. Some of the goals included:"
+          },
+          {
+            "ol": [
+              "Simplify the user interface: The objective was to create a user-friendly experience that made it easier for stakeholders to access and manage workforce data.",
+              "Enhance data insights: The project aimed to provide stakeholders with real-time, comprehensive insights into the workforce through improved data visualisation techniques.",
+              "Streamline workflows: The goal was to reduce the number of steps required to complete tasks and increase the overall efficiency of the workforce management process.",
+              "Foster collaboration: The redesigned solution aimed to encourage collaboration between stakeholders by providing a centralised platform for workforce management."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Challenges",
+        "level": 2,
+        "items": [
+          {
+            "p": "The biggest challenge of the project was with the legacy product. As Workforce Management wasn't the pilot, the team was required to synchronise with existing flows and enhance mostly table-heavy representation"
+          },
+          {
+            "p": "To tackle this challenge, I utilised my skills in user-centred design and data visualisation to create custom dashboards that were both intuitive and easy to use. This involved working closely with a team of developers and data analysts to understand the complexity of the data and translate it into a visual representation that was accessible to all stakeholders."
+          },
+          {
+            "img": "assets/img/workforce/02.png"
+          }
+        ]
+      },
+      {
+        "h": "Activities",
+        "level": 2,
+        "items": []
+      },
+      {
+        "h": "Approach:",
+        "level": 3,
+        "items": [
+          {
+            "p": "Even though the data set was reused and collaboratively received from parental application, some visualisations and data tables were not straightforward to work with."
+          },
+          {
+            "ul": [
+              "Many of the visualisations created for the product were done in multiple variations, in collaboration with Data Analysts, to define the best available option. Later tested with end-users in guerrilla and usability testing approaches. For testing, scenarios were defined, which helped us identify the level of clarity for visualisation, define the scale, and be able to compare them. For example:",
+              "“Based on the information on the page, identify the employees who might be having issues and would need help.”"
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Legacy Inventory:",
+        "level": 3,
+        "items": [
+          {
+            "p": "The initial application was a stand-alone product that required inventory and systematisation before transferring functionality into a new product that was part of the product portfolio."
+          },
+          {
+            "p": "Inventory included: UX audit, usability testing, checks of Google Analytics data (to verify and identify the areas which were not in use anymore), mapping the functionality of the product AS-IS to the desired TO-BE, and heuristic evaluation."
+          }
+        ]
+      },
+      {
+        "h": "Other activities:",
+        "level": 3,
+        "items": [
+          {
+            "p": "During my assignment on the project, I was part of a team of 3 designers, and in later terms performed as Team Leader. My main activities were the creation of the UI by transferring the requirements and adapting the legacy product, in terms of the common Design System. I conducted an inventory (Audit) of the legacy system, usability testing, and interview sessions with active users. Based on the requirements and data sets, I’ve worked on the creation of data visualisation sections of the product and new features."
+          },
+          {
+            "img": "assets/img/workforce/03.png"
+          }
+        ]
+      },
+      {
+        "h": "Workshops and Brainstorming",
+        "level": 3,
+        "items": [
+          {
+            "p": "For the improvement and reskinning brainstorming and roadmap planning workshops were regularly held with UX-Product-BA collaboration."
+          },
+          {
+            "img": "assets/img/workforce/04.png"
+          }
+        ]
+      },
+      {
+        "h": "Data visualisation drill-down",
+        "level": 2,
+        "items": [
+          {
+            "p": "In its nature, this project was really heavy on data visualisation and work with tables. All of the visualisations were custom and built by me from scratch."
+          }
+        ]
+      },
+      {
+        "h": "Usability testing and user interviews",
+        "level": 3,
+        "items": [
+          {
+            "p": "A set of KPIs was set for the product to track and measure the success level of the redesign and improvements. Also, for this purpose, usability testing sessions were performed and user feedback was gathered through interviews."
+          },
+          {
+            "img": "assets/img/workforce/05.png"
+          }
+        ]
+      },
+      {
+        "h": "Design “space” and documentation",
+        "level": 2,
+        "items": [
+          {
+            "p": "One of the pain points of the project was a confusing design process and documentation. The design team was flexible, but also with frequent team member rotation, so a clear, well-described, common process and design documentation were required."
+          },
+          {
+            "p": "I’ve created a KB Design Space, set up the system of “Space”, “Case” and “Section” components, and a hierarchy of documents to maintain designs up-to-date and systematised."
+          },
+          {
+            "ul": [
+              "“Space” originally was a complex area with design documentation for a specific product.",
+              "“Case” could be a complex functionality, a page, or a combination of two (like Epic > Story).",
+              "“Section” had information about a specific area of Case usage, for example, a description of the graph, tooltip, modal, or had a use case that was related, but slightly different from the Case."
+            ]
+          },
+          {
+            "img": "assets/img/workforce/06.png"
+          }
+        ]
+      },
+      {
+        "h": "Achievements",
+        "level": 2,
+        "items": [
+          {
+            "p": "The end result was a powerful tool that provided valuable insights into the workforce, allowing the company to make informed decisions and optimise its human capital. The dashboard received high praise for its user-friendly design and was widely adopted within the company by management, making a significant impact on their overall efficiency."
+          },
+          {
+            "p": "The legacy product was transferred into a new design, according to common design system components (portfolio), along with updates and expanded functionality, before the older versionise deprecated and shut down."
+          },
+          {
+            "p": "Design processes were structured and systematised in the KB documents, maintained, and reused for the onboarding of new designers."
+          }
+        ]
+      }
+    ],
+    "pills": [
+      "Web app",
+      "Data visualisation",
+      "Enterprise",
+      "Workshops",
+      "Usability testing",
+      "Documentation"
+    ]
+  },
+  {
+    "key": "marketing",
+    "title": "Marketing dashboards for a world-leading Marketing Company",
+    "thumb": "assets/img/marketing/thumb.png",
+    "source": "https://malynkadesign.super.site/marketing-dashboards-for-a-world-leading-marketing-company",
+    "page": true,
+    "tag": "Product design",
+    "lead": [],
+    "meta": [
+      "Participated for: 4 months",
+      "Client: USA, UK, worldwide",
+      "Client is the world's largest advertising media company by billings. It provides multiple platforms for investment management, analytics, and services in advertising."
+    ],
+    "hero": "assets/img/marketing/01.png",
+    "sections": [
+      {
+        "h": "Goals",
+        "level": 2,
+        "items": [
+          {
+            "p": "The world's leading media investment company, USA, Canada. The goals of the project were as follows:"
+          },
+          {
+            "ul": [
+              "Update a legacy product for the transition from custom-made data visualisation reporting to Power BI",
+              "Create a new solution for advanced notification of marketing agents of various events",
+              "Visualise crucial points and metrics to enhance the decision-making process for marketing agents, managers, and clients."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Challenges",
+        "level": 2,
+        "items": [
+          {
+            "p": "The main challenge that impacted the process was the diversity of legacy products that were used for decades, and each country had its own version of custom-built products. Most of the products had spreadsheet representations, which had to be translated into graphics and visualisations for Dashboards."
+          },
+          {
+            "p": "Other difficulties were caused by the closed environment of end-users, designers, or business analytics who weren’t able to conduct interviews, usability testing sessions, or other activities directly with end-users. These activities were performed and recorded by a specific stakeholder for the client side based on the recommendations and scripts from our team."
+          },
+          {
+            "p": "The last but not least challenging point of the project was NOT accessible, and most of the rules of accessibility weren’t applicable. But the team was doing their best to regulate this problem."
+          }
+        ]
+      },
+      {
+        "h": "Requirements gathering and workshops",
+        "level": 2,
+        "items": [
+          {
+            "p": "All communication with stakeholders and business representatives, up to and including usability testing sessions and workshops, was held online between the US, UK, Ukraine, and Hong Kong. Brainstorming and ideation workshops were held in the form of online collaboration."
+          },
+          {
+            "p": "Several of the critical activities held regularly were: “Yes / No” workshops, brainstorming workshops, and tree-testing for IA."
+          },
+          {
+            "img": "assets/img/marketing/02.png"
+          }
+        ]
+      },
+      {
+        "h": "Usability testing",
+        "level": 2,
+        "items": [
+          {
+            "p": "Most of the solutions went through usability testing, with either team or users on local, market, regional, and global levels, and went through design review and adjustments sessions."
+          },
+          {
+            "p": "Due to limitations from stakeholders, the typical process for usability testing was adjusted: based on the use cases from BA, the UX design team created flow charts, workflows, or prototypes of high-fidelity visuals; for the use cases were prepared assumptions, scenarios, and guidance for conducting the session; all sessions were conducted by a specific stakeholder from client side; recordings analysed by the UX/BA team, and formed into a list of proposals, improvements or action items for subsequent sessions."
+          },
+          {
+            "img": "assets/img/marketing/03.png"
+          }
+        ]
+      },
+      {
+        "h": "Design System and style guide",
+        "level": 2,
+        "items": [
+          {
+            "p": "Some of the products from the portfolio already had style guides and branding. Based on their design system, with standard components and layout scheme were created to be reused for the products. To fit the variety, several colour and typography variations were done for each component to fit with the existing style guides. Some of the colour schemes were adjusted to fit the product's functionality. A system of flexible graphs available for customisation was started."
+          },
+          {
+            "img": "assets/img/marketing/04.png"
+          }
+        ]
+      },
+      {
+        "h": "Data visualization",
+        "level": 2,
+        "items": [
+          {
+            "p": "The project involved extensive work with data visualisation and a team of data analysts. In general, the approach was correct for such a large system, but also more complicated for design, as Power BI has certain limitations and specifications to work with."
+          },
+          {
+            "img": "assets/img/marketing/05.png"
+          }
+        ]
+      },
+      {
+        "h": "Achievements",
+        "level": 2,
+        "items": [
+          {
+            "p": "As a result of my short-term collaboration with the project, I successfully delivered the design concept of universal Investment Dashboard templates, which will be used for the update of the dashboard for every country."
+          },
+          {
+            "p": "This update was a major goal for the company due to differences and the cost of maintenance of different systems in every location, instead of one unified,"
+          },
+          {
+            "p": "The finished design went through testing and reviews and achieved specific KPIs that were defined for the work."
+          },
+          {
+            "p": "Only one UX goal wasn’t achieved during the period of my collaboration with the project - an accessibility level of at least AA for the whole system. The goal was not a priority for the company and was often delayed, but it was definitely necessary for the UX team; in conclusion, it was solved only partially."
+          },
+          {
+            "img": "assets/img/marketing/06.png"
+          }
+        ]
+      }
+    ],
+    "pills": [
+      "Dashboards",
+      "Data visualisation",
+      "Design system",
+      "Workshops",
+      "Usability testing"
+    ]
+  },
+  {
+    "key": "telecom",
+    "title": "Telecommuting and remote collaboration products",
+    "thumb": "assets/img/telecom/thumb.png",
+    "source": "https://malynkadesign.super.site/telecommuting-and-remote-collaboration-products",
+    "page": true,
+    "desc": "Family of communication products: Android and iOS apps, Electron-powered device for meeting rooms, desktop and web clients.",
+    "tag": "Product design & UX research",
+    "lead": [
+      "This project combined not a few but 9 different branches for web, mobile, desktop, hybrid apps and custom products. I was involved in 6 branches and was the design owner for one hybrid app based on Electron."
+    ],
+    "meta": [
+      "Participated for 10 months",
+      "Client: Germany"
+    ],
+    "hero": "assets/img/telecom/hero.png",
+    "sections": [
+      {
+        "h": "Goals",
+        "level": 2,
+        "items": [
+          {
+            "p": "The client company provides software-based enterprise unified communications, including voice, web collaboration, video conferencing and contact centre, networking products and services. The goals of the project were as follows:"
+          },
+          {
+            "ol": [
+              "Enhance user experience: The design department aimed to improve the overall user experience of the telecommuting product, ensuring that it is intuitive, user-friendly and visually appealing.",
+              "Increase product adoption: The design department focused on creating compelling design solutions that encourage the adoption and usage of the telecommuting product by the target audience.",
+              "Ensure brand consistency: The design department worked to maintain a consistent visual identity and brand aesthetic across all aspects of the telecommuting product, including its user interface, marketing materials and communications.",
+              "Create a new product: The product line was growing, so a new product had to be designed and presented."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Challenges",
+        "level": 2,
+        "items": [
+          {
+            "ul": [
+              "Design a new product from scratch in a short time, with the smallest learning curve and limited capabilities.",
+              "Update the UI and expand the functionality of the existing product, scaling that functionality to all supported formats and platforms while keeping the native look and feel of every client application.",
+              "Develop the design system and documentation for all platforms, to keep the product consistent and improve the design process for later updates. This challenge fell mainly on the UX team."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "“Meeting room” product",
+        "level": 2,
+        "items": []
+      },
+      {
+        "h": "Estimation",
+        "level": 3,
+        "items": [
+          {
+            "p": "As the design owner of the Meeting Room stream, I was responsible for planning the product together with key stakeholders. During the first planning period, we defined the scope of activities for the MVP version of the product."
+          },
+          {
+            "ul": [
+              "Estimates for the design activities were made with the PERT method.",
+              "They were managed as a Gantt chart at first, and later moved fully to Jira."
+            ]
+          },
+          {
+            "img": "assets/img/telecom/01.png"
+          }
+        ]
+      },
+      {
+        "h": "Wireflow",
+        "level": 3,
+        "items": [
+          {
+            "p": "As a starting point for a new project, after initial research for the different tasks, I used rapid wireframes and workflows for quick reviews, guerilla testing and an iterative process."
+          },
+          {
+            "img": "assets/img/telecom/02.png"
+          }
+        ]
+      },
+      {
+        "h": "Prototyping",
+        "level": 3,
+        "items": [
+          {
+            "p": "For all of the platforms, I created multiple prototypes in Sketch and InVision for testing and presentation."
+          },
+          {
+            "img": "assets/img/telecom/03.png",
+            "cap": "Components library and wireframing"
+          }
+        ]
+      },
+      {
+        "h": "On-site collaboration and workshops",
+        "level": 2,
+        "items": [
+          {
+            "p": "Most of the planning and collaboration with stakeholders happened online. Some designs were also created, presented, reviewed and discussed during on-site visits of our team to customers, including Scrum planning and testing of the MVP product."
+          },
+          {
+            "img": "assets/img/telecom/04.png",
+            "cap": "On-site business trip for brainstorming and planning"
+          }
+        ]
+      },
+      {
+        "h": "Design system",
+        "level": 2,
+        "items": [
+          {
+            "p": "As part of the big DesignOps initiative, I created the design for the main product, with variations for Web and Desktop, started the Android version, and maintained the style guide and design documentation. The UX team reached its key KPIs by standardising regular accessibility reviews and keeping the applications at the AA–AAA level of WCAG."
+          },
+          {
+            "p": "One of my personal challenges was the dark mode colour scheme, given how varied the products were. I did it by mapping all of the components in three dimensions:"
+          },
+          {
+            "ul": [
+              "Text: primary, secondary, tertiary",
+              "Graphic content: icons and elements",
+              "Backgrounds"
+            ]
+          },
+          {
+            "img": "assets/img/telecom/05.png"
+          }
+        ]
+      },
+      {
+        "h": "User testing",
+        "level": 2,
+        "items": [
+          {
+            "p": "Most of the solutions and concepts for the Meeting Room went through usability testing. We tested with the team on simple tablets, with InVision mirrored to test the flow, or with users in labs on actual devices."
+          },
+          {
+            "img": "assets/img/telecom/06.png",
+            "cap": "Usability testing of the Meeting room"
+          }
+        ]
+      },
+      {
+        "h": "Achievements",
+        "level": 2,
+        "items": [
+          {
+            "ul": [
+              "Built the control panel from scratch and successfully presented it to main and third-party customers. After some iterations, the design settled on simplicity and the smallest learning curve for this case.",
+              "Improved the user experience of the Meeting Room software and expanded it with new modes, content and options.",
+              "Circuit is a big project with about 9 streams and 13 teams. In addition to the Meeting Room and control panel, I designed solutions for desktop, Android, iOS and web, including accessibility reviews, dark mode and other features, which expanded my sphere of responsibility."
+            ]
+          },
+          {
+            "img": "assets/img/telecom/07.png",
+            "cap": "UI of the products from the portfolio I've worked with"
+          }
+        ]
+      }
+    ],
+    "pills": [
+      "Mobile",
+      "Desktop",
+      "Web",
+      "Electron app",
+      "Design system",
+      "Accessibility",
+      "Dark mode",
+      "User testing"
+    ]
+  },
+  {
+    "key": "landings",
+    "title": "Collection of landing for misc products",
+    "thumb": "assets/img/landings/thumb.png",
+    "source": "https://malynkadesign.super.site/collection-of-landings",
+    "page": true,
+    "desc": "Collection of landing pages for miscellaneous products.",
+    "tag": "Web design",
+    "lead": [
+      "Many companies need a good and converting landing page. Here you can find a set of landing pages for various products."
+    ],
+    "meta": [
+      "Timeline: 2016–present",
+      "Client: Various"
+    ],
+    "sections": [
+      {
+        "h": "Website for mentorship platform",
+        "level": 2,
+        "items": [
+          {
+            "row": [
+              "assets/img/landings/hero.png",
+              "assets/img/landings/mentorship.gif"
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Landing page for a portfolio of enterprise products",
+        "level": 2,
+        "items": [
+          {
+            "row": [
+              "assets/img/landings/skills.png",
+              "assets/img/landings/skills.gif"
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Landing page for women-exclusive gym",
+        "level": 2,
+        "items": [
+          {
+            "row": [
+              "assets/img/landings/gym.png",
+              "assets/img/landings/gym.gif"
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Landing page for summer camp and retreat centre",
+        "level": 2,
+        "items": [
+          {
+            "row": [
+              "assets/img/landings/retreat.png",
+              "assets/img/landings/retreat.gif"
+            ]
+          }
+        ]
+      }
+    ],
+    "pills": [
+      "Web",
+      "Landing pages",
+      "Responsive",
+      "Animated previews"
+    ]
+  },
+  {
+    "key": "freelance",
+    "title": "Miscellaneous freelance projects",
+    "thumb": "assets/img/freelance/thumb.png",
+    "source": "https://malynkadesign.super.site/miscellaneous-freelance-projects",
+    "page": true,
+    "tag": "",
+    "lead": [
+      "Here you can find a short overview of other projects that I did."
+    ],
+    "meta": [
+      "Timeline: 2016-2022",
+      "Client: Various"
+    ],
+    "hero": null,
+    "sections": [
+      {
+        "h": "🖥️ Website and Web-app for SaaS form builder",
+        "level": 3,
+        "items": [
+          {
+            "p": "Redesigned a global SaaS platform and marketing website, unifying user experience across web and app. Conducted research and testing to uncover usability gaps, built a scalable design system, and created marketing materials supporting new product launches."
+          },
+          {
+            "img": "assets/img/freelance/01.png"
+          },
+          {
+            "chips": [
+              "Research",
+              "User Testing",
+              "Wireframing",
+              "Prototyping",
+              "Design System",
+              "Marketing Design"
+            ],
+            "label": "Activities"
+          },
+          {
+            "meta": "Client: Worldwide · Participated for: 2+ years"
+          }
+        ]
+      },
+      {
+        "h": "🖥️ Visualisations for college aggregator - Collegenumbers",
+        "level": 3,
+        "items": [
+          {
+            "p": "Designed an interactive data visualisation dashboard for a college aggregator platform, helping users compare institutions by metrics like tuition, acceptance rate, and graduation outcomes. Focused on clarity, accessibility, and insight-driven presentation to support informed decision-making."
+          },
+          {
+            "img": "assets/img/freelance/02.png"
+          },
+          {
+            "chips": [
+              "Data Visualisation",
+              "Prototyping",
+              "UI Design"
+            ],
+            "label": "Activities"
+          },
+          {
+            "meta": "Client: USA · Participated for: 2 months"
+          }
+        ]
+      },
+      {
+        "h": "🖥️ UX and usability Audit for task manager",
+        "level": 3,
+        "items": [
+          {
+            "p": "Performed a comprehensive usability audit of a task management platform, identifying UX friction points and structural inconsistencies. Delivered actionable recommendations with priority mapping and an interface improvement plan."
+          },
+          {
+            "img": "assets/img/freelance/03.png"
+          },
+          {
+            "chips": [
+              "UX Audit",
+              "Heuristic Evaluation",
+              "Expert Review",
+              "UX Recommendations"
+            ],
+            "label": "Activities"
+          },
+          {
+            "meta": "Client: USA · Participated for: <1 week"
+          }
+        ]
+      },
+      {
+        "h": "📱 App design for a service company",
+        "level": 3,
+        "items": [
+          {
+            "p": "Developed a clear, modern visual style and prototypes for an iOS app, aligning the product’s look and feel with brand values and service goals."
+          },
+          {
+            "img": "assets/img/freelance/04.png"
+          },
+          {
+            "chips": [
+              "Visual Design",
+              "Prototyping",
+              "UI",
+              "Design Handoff"
+            ],
+            "label": "Activities"
+          },
+          {
+            "meta": "Client: USA · Participated for: 4 months"
+          }
+        ]
+      },
+      {
+        "h": "🖥️ Dashboards for an insurance company",
+        "level": 3,
+        "items": [
+          {
+            "p": "Designed responsive dashboards that simplify complex insurance data visualisation. Established a style guide and validated design choices through testing to improve clarity and usability."
+          },
+          {
+            "img": "assets/img/freelance/05.png"
+          },
+          {
+            "chips": [
+              "Wireframing",
+              "Prototyping",
+              "Style Guide",
+              "User Testing",
+              "UI Design"
+            ],
+            "label": "Activities"
+          },
+          {
+            "meta": "Client: Worldwide · Participated for: 1 month"
+          }
+        ]
+      },
+      {
+        "h": "🖥️ 📱 Booking app for a wellness centre",
+        "level": 3,
+        "items": [
+          {
+            "p": "Created a cross-platform booking experience with a soothing visual tone and streamlined navigation, reducing booking time and improving user satisfaction."
+          },
+          {
+            "img": "assets/img/freelance/06.png"
+          },
+          {
+            "chips": [
+              "Wireframing",
+              "Prototyping",
+              "Style Guide",
+              "Usability Testing",
+              "Visual Design"
+            ],
+            "label": "Activities"
+          },
+          {
+            "meta": "Client: South Africa · Participated for: 1 month"
+          }
+        ]
+      },
+      {
+        "h": "🖥️ 📱 Responsive website for IoT company",
+        "level": 3,
+        "items": [
+          {
+            "p": "Defined UX direction and built a fully responsive website highlighting IoT products and use cases, combining modern aesthetics with clarity to support lead generation."
+          },
+          {
+            "img": "assets/img/freelance/07.png"
+          },
+          {
+            "chips": [
+              "UX Research",
+              "Wireframing",
+              "Prototyping",
+              "Style Guide",
+              "UI Design"
+            ],
+            "label": "Activities"
+          },
+          {
+            "meta": "Client: Saudi Arabia · Participated for: 1.5 month"
+          }
+        ]
+      },
+      {
+        "h": "🖥️ Key flow for form builder SaaS",
+        "level": 3,
+        "items": [
+          {
+            "p": "Ran focused UX research and usability testing to refine the form creation flow, improving task completion rates and overall usability."
+          },
+          {
+            "img": "assets/img/freelance/08.png"
+          },
+          {
+            "chips": [
+              "UX Research",
+              "Interviews",
+              "Survey",
+              "Prototyping",
+              "Usability Testing"
+            ],
+            "label": "Activities"
+          },
+          {
+            "meta": "Client: UK · Participated for: <1 month"
+          }
+        ]
+      },
+      {
+        "h": "🖥️ Landing page for the insurance company",
+        "level": 3,
+        "items": [
+          {
+            "p": "Designed a high-converting landing page supported by visual research and a modular component library, helping the client strengthen digital presence and conversion."
+          },
+          {
+            "img": "assets/img/freelance/09.png"
+          },
+          {
+            "chips": [
+              "Visual Research",
+              "Wireframing",
+              "UI Design",
+              "Component Library"
+            ],
+            "label": "Activities"
+          },
+          {
+            "meta": "Client: Singapore · Participated for: 1 month"
+          }
+        ]
+      }
+    ],
+    "pills": [
+      "Web",
+      "Mobile",
+      "Dashboards",
+      "SaaS",
+      "UX audit",
+      "Responsive"
+    ]
+  }
+]
