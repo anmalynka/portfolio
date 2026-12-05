@@ -2,7 +2,7 @@
   {
     "key": "skills",
     "title": "Skills mapping environment / API",
-    "thumb": "assets/img/skills/thumb.png",
+    "thumb": "assets/img/skills/thumb.webp",
     "source": "https://malynkadesign.super.site/skills-mapping-environment-api",
     "page": true,
     "tag": "Product design",
@@ -13,7 +13,7 @@
       "Participated for: 26 months",
       "Client: USA"
     ],
-    "hero": "assets/img/skills/01.png",
+    "hero": "assets/img/skills/01.webp",
     "sections": [
       {
         "h": "Goals",
@@ -59,7 +59,7 @@
             ]
           },
           {
-            "img": "assets/img/skills/02.png"
+            "img": "assets/img/skills/02.webp"
           }
         ]
       },
@@ -71,7 +71,7 @@
             "p": "Work on the project was done in terms of the hybrid Scrum process. The project itself was a mix of service and product approaches, so feature planning and scope were built with high-end user involvement. For the design team, I built a Kanban-based design process with an emphasis on regular research periods, end-user testing, and bi-weekly engagement sessions for brainstorming with stakeholders. Interesting fact: due to the advanced design system that was reused from the parental platform, wireframing was almost excluded from the process, and replaced by the creation of charts and full mid-fidelity visual prototypes."
           },
           {
-            "img": "assets/img/skills/03.png"
+            "img": "assets/img/skills/03.webp"
           }
         ]
       },
@@ -86,7 +86,7 @@
             "p": "So, most of the functionality was tailored to the specific, well-known group of users, and regular interviews, testing, and feedback sessions were applied."
           },
           {
-            "img": "assets/img/skills/04.png"
+            "img": "assets/img/skills/04.webp"
           }
         ]
       },
@@ -98,7 +98,7 @@
             "p": "For tracking progress and measuring KPIs, almost every new feature created scenarios and metrics. Google Analytics was involved in really understanding the goals of the users."
           },
           {
-            "img": "assets/img/skills/05.png"
+            "img": "assets/img/skills/05.webp"
           }
         ]
       },
@@ -116,10 +116,10 @@
             ]
           },
           {
-            "img": "assets/img/skills/06.gif"
+            "img": "assets/img/skills/06.webp"
           },
           {
-            "img": "assets/img/skills/07.png"
+            "img": "assets/img/skills/07.webp"
           }
         ]
       }
@@ -136,7 +136,7 @@
   {
     "key": "aggregator",
     "title": "Aggregator website for hiring contractors",
-    "thumb": "assets/img/aggregator/thumb.png",
+    "thumb": "assets/img/aggregator/thumb.webp",
     "source": "https://malynkadesign.super.site/aggregator-website-for-hiring-contractors",
     "page": true,
     "tag": "Product design & UX research",
@@ -147,7 +147,7 @@
       "Participated for: 3 months",
       "Client: Ukraine"
     ],
-    "hero": "assets/img/aggregator/01.png",
+    "hero": "assets/img/aggregator/01.webp",
     "sections": [
       {
         "h": "Goals",
@@ -205,7 +205,7 @@
             "p": "Based on research and interviews, creating 2 personas: customer and master (or company) helped to determine the motivation and main frustration points for each kind of user. For some of the generic functions that didn’t have a very specific persona, the JTBD approach was used as the most efficient."
           },
           {
-            "img": "assets/img/aggregator/02.png"
+            "img": "assets/img/aggregator/02.webp"
           }
         ]
       },
@@ -222,7 +222,7 @@
             "p": "Based on the initial brief and communication with stakeholders, several hypotheses were defined, which were verified during interview sessions. Based on the unified script, I conducted several interviews with potential users and did the survey for both groups of personas. In the surveys, 83 people participated, which allowed for the revealing of some interesting and important insights that helped improve personas."
           },
           {
-            "img": "assets/img/aggregator/03.png"
+            "img": "assets/img/aggregator/03.webp"
           }
         ]
       },
@@ -234,7 +234,7 @@
             "p": "Even though that initial project was just an MVP with very limited functionality, it created Ian A for future development and separated website navigation into 7 categories."
           },
           {
-            "img": "assets/img/aggregator/04.png"
+            "img": "assets/img/aggregator/04.webp"
           }
         ]
       },
@@ -269,7 +269,7 @@
             "p": "Based on the mood board and the request of the client, we have defined 3 colour themes and style samples. For the selected one,d two versions of visual design were created- one light for MVP, having components set in the dark for future implementation. For the styles selected, a style guide for existing pages was created, and simple samples of advanced components, so that the project may be expanded from MVP later. During my participation, the product wasn't fully finished, so the main visual artefact was wireframes."
           },
           {
-            "img": "assets/img/aggregator/05.png"
+            "img": "assets/img/aggregator/05.webp"
           }
         ]
       },
@@ -281,7 +281,7 @@
             "p": "The final solution was a comprehensive platform that was optimised for ease of use, efficiency, and clarity. It brought together masters, contractors, and those who wanted to get a renovation, enabling them to collaborate and find the right fit for their project needs. The platform received positive feedback from users and stakeholders alike."
           },
           {
-            "img": "assets/img/aggregator/06.png"
+            "img": "assets/img/aggregator/06.webp"
           }
         ]
       }
@@ -298,7 +298,7 @@
   {
     "key": "fintech",
     "title": "AI-powered Fintech product for fin-managers",
-    "thumb": "assets/img/fintech/thumb.png",
+    "thumb": "assets/img/fintech/thumb.webp",
     "source": "https://malynkadesign.super.site/fintech-product-for-financial-managers",
     "page": true,
     "tag": "",
@@ -307,7 +307,7 @@
       "Disclaimer: Data and styles are replaced for privacy. If the UI looks a little unbalanced, or some elements are not contrasted, it may be due to the bulk update of the styles."
     ],
     "meta": [],
-    "hero": "assets/img/fintech/01.png",
+    "hero": "assets/img/fintech/01.webp",
     "sections": [
       {
         "h": "Activities",
@@ -364,7 +364,7 @@
             "p": "The report was well-received and provided a valuable starting point for the redesign project. It helped stakeholders to better understand the challenges faced by users and provided a clear roadmap for improving the overall user experience."
           },
           {
-            "img": "assets/img/fintech/02.png"
+            "img": "assets/img/fintech/02.webp"
           }
         ]
       },
@@ -396,7 +396,7 @@
             ]
           },
           {
-            "img": "assets/img/fintech/03.png"
+            "img": "assets/img/fintech/03.webp"
           }
         ]
       },
@@ -414,7 +414,7 @@
             "p": "Throughout the redesign process, I collaborated closely with stakeholders and subject matter experts to ensure that the final solution met the needs of all stakeholders. This involved ongoing communication and iteration."
           },
           {
-            "img": "assets/img/fintech/04.png"
+            "img": "assets/img/fintech/04.webp"
           }
         ]
       },
@@ -432,7 +432,7 @@
             "p": "These documents were a crucial part of the redesign when the project moved to the development stage, providing a clear and comprehensive guide for development, as well as a reference for future design work. They ensured that the redesign would be implemented consistently and effectively, while also providing a foundation for future design work."
           },
           {
-            "img": "assets/img/fintech/05.png"
+            "img": "assets/img/fintech/05.webp"
           }
         ]
       },
@@ -444,7 +444,7 @@
             "p": "The final solution was a comprehensive redesign of the fintech product, optimised for ease of use, efficiency, and clarity. It represented a significant improvement over the original system and received positive feedback from users and stakeholders alike."
           },
           {
-            "img": "assets/img/fintech/06.png"
+            "img": "assets/img/fintech/06.webp"
           }
         ]
       }
@@ -461,7 +461,7 @@
   {
     "key": "seismic",
     "title": "No-code workflow builder for Seismic engineers",
-    "thumb": "assets/img/seismic/thumb.png",
+    "thumb": "assets/img/seismic/thumb.webp",
     "source": "https://malynkadesign.super.site/fintech-product-for-financial-managers-1",
     "page": true,
     "tag": "",
@@ -469,7 +469,7 @@
       "Built a seismic analysis platform from scratch, progressing from POC → MVP → full product, integrating advanced industry algorithms to deliver actionable insights and interactive visualisations for engineers and analysts. The project combined complex technical workflows with scalable UX design to support decision-making and collaboration across seismic teams."
     ],
     "meta": [],
-    "hero": "assets/img/seismic/01.png",
+    "hero": "assets/img/seismic/01.webp",
     "sections": [
       {
         "h": "Goals",
@@ -504,7 +504,7 @@
             ]
           },
           {
-            "img": "assets/img/seismic/02.png"
+            "img": "assets/img/seismic/02.webp"
           }
         ]
       },
@@ -523,7 +523,7 @@
             ]
           },
           {
-            "img": "assets/img/seismic/03.png"
+            "img": "assets/img/seismic/03.webp"
           }
         ]
       },
@@ -541,7 +541,7 @@
             ]
           },
           {
-            "img": "assets/img/seismic/04.png"
+            "img": "assets/img/seismic/04.webp"
           }
         ]
       },
@@ -557,7 +557,7 @@
             ]
           },
           {
-            "img": "assets/img/seismic/05.png"
+            "img": "assets/img/seismic/05.webp"
           }
         ]
       },
@@ -577,7 +577,7 @@
             ]
           },
           {
-            "img": "assets/img/seismic/ai-delivery.png"
+            "img": "assets/img/seismic/ai-delivery.webp"
           }
         ]
       },
@@ -593,12 +593,12 @@
             ]
           },
           {
-            "img": "assets/img/seismic/06.gif"
+            "img": "assets/img/seismic/06.webp"
           },
           {
             "split": {
-              "a": "assets/img/seismic/07a.png",
-              "b": "assets/img/seismic/07b.png",
+              "a": "assets/img/seismic/07a.webp",
+              "b": "assets/img/seismic/07b.webp",
               "tag": "↑ Product presentations"
             }
           }
@@ -622,7 +622,7 @@
   {
     "key": "workforce",
     "title": "Workforce management enterprise tool",
-    "thumb": "assets/img/workforce/thumb.png",
+    "thumb": "assets/img/workforce/thumb.webp",
     "source": "https://malynkadesign.super.site/workforce-management-enterprise-tool",
     "page": true,
     "tag": "Product design, user research",
@@ -633,7 +633,7 @@
       "Participated for 9 months",
       "Client: USA, worldwide"
     ],
-    "hero": "assets/img/workforce/01.png",
+    "hero": "assets/img/workforce/01.webp",
     "sections": [
       {
         "h": "Goals",
@@ -663,7 +663,7 @@
             "p": "To tackle this challenge, I utilised my skills in user-centred design and data visualisation to create custom dashboards that were both intuitive and easy to use. This involved working closely with a team of developers and data analysts to understand the complexity of the data and translate it into a visual representation that was accessible to all stakeholders."
           },
           {
-            "img": "assets/img/workforce/02.png"
+            "img": "assets/img/workforce/02.webp"
           }
         ]
       },
@@ -707,7 +707,7 @@
             "p": "During my assignment on the project, I was part of a team of 3 designers, and in later terms performed as Team Leader. My main activities were the creation of the UI by transferring the requirements and adapting the legacy product, in terms of the common Design System. I conducted an inventory (Audit) of the legacy system, usability testing, and interview sessions with active users. Based on the requirements and data sets, I’ve worked on the creation of data visualisation sections of the product and new features."
           },
           {
-            "img": "assets/img/workforce/03.png"
+            "img": "assets/img/workforce/03.webp"
           }
         ]
       },
@@ -719,7 +719,7 @@
             "p": "For the improvement and reskinning brainstorming and roadmap planning workshops were regularly held with UX-Product-BA collaboration."
           },
           {
-            "img": "assets/img/workforce/04.png"
+            "img": "assets/img/workforce/04.webp"
           }
         ]
       },
@@ -740,7 +740,7 @@
             "p": "A set of KPIs was set for the product to track and measure the success level of the redesign and improvements. Also, for this purpose, usability testing sessions were performed and user feedback was gathered through interviews."
           },
           {
-            "img": "assets/img/workforce/05.png"
+            "img": "assets/img/workforce/05.webp"
           }
         ]
       },
@@ -762,7 +762,7 @@
             ]
           },
           {
-            "img": "assets/img/workforce/06.png"
+            "img": "assets/img/workforce/06.webp"
           }
         ]
       },
@@ -794,7 +794,7 @@
   {
     "key": "marketing",
     "title": "Marketing dashboards for a world-leading Marketing Company",
-    "thumb": "assets/img/marketing/thumb.png",
+    "thumb": "assets/img/marketing/thumb.webp",
     "source": "https://malynkadesign.super.site/marketing-dashboards-for-a-world-leading-marketing-company",
     "page": true,
     "tag": "Product design",
@@ -804,7 +804,7 @@
       "Client: USA, UK, worldwide",
       "Client is the world's largest advertising media company by billings. It provides multiple platforms for investment management, analytics, and services in advertising."
     ],
-    "hero": "assets/img/marketing/01.png",
+    "hero": "assets/img/marketing/01.webp",
     "sections": [
       {
         "h": "Goals",
@@ -848,7 +848,7 @@
             "p": "Several of the critical activities held regularly were: “Yes / No” workshops, brainstorming workshops, and tree-testing for IA."
           },
           {
-            "img": "assets/img/marketing/02.png"
+            "img": "assets/img/marketing/02.webp"
           }
         ]
       },
@@ -863,7 +863,7 @@
             "p": "Due to limitations from stakeholders, the typical process for usability testing was adjusted: based on the use cases from BA, the UX design team created flow charts, workflows, or prototypes of high-fidelity visuals; for the use cases were prepared assumptions, scenarios, and guidance for conducting the session; all sessions were conducted by a specific stakeholder from client side; recordings analysed by the UX/BA team, and formed into a list of proposals, improvements or action items for subsequent sessions."
           },
           {
-            "img": "assets/img/marketing/03.png"
+            "img": "assets/img/marketing/03.webp"
           }
         ]
       },
@@ -875,7 +875,7 @@
             "p": "Some of the products from the portfolio already had style guides and branding. Based on their design system, with standard components and layout scheme were created to be reused for the products. To fit the variety, several colour and typography variations were done for each component to fit with the existing style guides. Some of the colour schemes were adjusted to fit the product's functionality. A system of flexible graphs available for customisation was started."
           },
           {
-            "img": "assets/img/marketing/04.png"
+            "img": "assets/img/marketing/04.webp"
           }
         ]
       },
@@ -887,7 +887,7 @@
             "p": "The project involved extensive work with data visualisation and a team of data analysts. In general, the approach was correct for such a large system, but also more complicated for design, as Power BI has certain limitations and specifications to work with."
           },
           {
-            "img": "assets/img/marketing/05.png"
+            "img": "assets/img/marketing/05.webp"
           }
         ]
       },
@@ -908,7 +908,7 @@
             "p": "Only one UX goal wasn’t achieved during the period of my collaboration with the project - an accessibility level of at least AA for the whole system. The goal was not a priority for the company and was often delayed, but it was definitely necessary for the UX team; in conclusion, it was solved only partially."
           },
           {
-            "img": "assets/img/marketing/06.png"
+            "img": "assets/img/marketing/06.webp"
           }
         ]
       }
@@ -924,7 +924,7 @@
   {
     "key": "telecom",
     "title": "Telecommuting and remote collaboration products",
-    "thumb": "assets/img/telecom/thumb.png",
+    "thumb": "assets/img/telecom/thumb.webp",
     "source": "https://malynkadesign.super.site/telecommuting-and-remote-collaboration-products",
     "page": true,
     "desc": "Family of communication products: Android and iOS apps, Electron-powered device for meeting rooms, desktop and web clients.",
@@ -936,7 +936,7 @@
       "Participated for 10 months",
       "Client: Germany"
     ],
-    "hero": "assets/img/telecom/hero.png",
+    "hero": "assets/img/telecom/hero.webp",
     "sections": [
       {
         "h": "Goals",
@@ -987,7 +987,7 @@
             ]
           },
           {
-            "img": "assets/img/telecom/01.png"
+            "img": "assets/img/telecom/01.webp"
           }
         ]
       },
@@ -999,7 +999,7 @@
             "p": "As a starting point for a new project, after initial research for the different tasks, I used rapid wireframes and workflows for quick reviews, guerilla testing and an iterative process."
           },
           {
-            "img": "assets/img/telecom/02.png"
+            "img": "assets/img/telecom/02.webp"
           }
         ]
       },
@@ -1011,7 +1011,7 @@
             "p": "For all of the platforms, I created multiple prototypes in Sketch and InVision for testing and presentation."
           },
           {
-            "img": "assets/img/telecom/03.png",
+            "img": "assets/img/telecom/03.webp",
             "cap": "Components library and wireframing"
           }
         ]
@@ -1024,7 +1024,7 @@
             "p": "Most of the planning and collaboration with stakeholders happened online. Some designs were also created, presented, reviewed and discussed during on-site visits of our team to customers, including Scrum planning and testing of the MVP product."
           },
           {
-            "img": "assets/img/telecom/04.png",
+            "img": "assets/img/telecom/04.webp",
             "cap": "On-site business trip for brainstorming and planning"
           }
         ]
@@ -1047,7 +1047,7 @@
             ]
           },
           {
-            "img": "assets/img/telecom/05.png"
+            "img": "assets/img/telecom/05.webp"
           }
         ]
       },
@@ -1059,7 +1059,7 @@
             "p": "Most of the solutions and concepts for the Meeting Room went through usability testing. We tested with the team on simple tablets, with InVision mirrored to test the flow, or with users in labs on actual devices."
           },
           {
-            "img": "assets/img/telecom/06.png",
+            "img": "assets/img/telecom/06.webp",
             "cap": "Usability testing of the Meeting room"
           }
         ]
@@ -1076,7 +1076,7 @@
             ]
           },
           {
-            "img": "assets/img/telecom/07.png",
+            "img": "assets/img/telecom/07.webp",
             "cap": "UI of the products from the portfolio I've worked with"
           }
         ]
@@ -1096,7 +1096,7 @@
   {
     "key": "landings",
     "title": "Collection of landing for misc products",
-    "thumb": "assets/img/landings/thumb.png",
+    "thumb": "assets/img/landings/thumb.webp",
     "source": "https://malynkadesign.super.site/collection-of-landings",
     "page": true,
     "desc": "Collection of landing pages for miscellaneous products.",
@@ -1115,8 +1115,8 @@
         "items": [
           {
             "row": [
-              "assets/img/landings/hero.png",
-              "assets/img/landings/mentorship.gif"
+              "assets/img/landings/hero.webp",
+              "assets/img/landings/mentorship.webp"
             ]
           }
         ]
@@ -1127,8 +1127,8 @@
         "items": [
           {
             "row": [
-              "assets/img/landings/skills.png",
-              "assets/img/landings/skills.gif"
+              "assets/img/landings/skills.webp",
+              "assets/img/landings/skills-anim.webp"
             ]
           }
         ]
@@ -1139,8 +1139,8 @@
         "items": [
           {
             "row": [
-              "assets/img/landings/gym.png",
-              "assets/img/landings/gym.gif"
+              "assets/img/landings/gym.webp",
+              "assets/img/landings/gym-anim.webp"
             ]
           }
         ]
@@ -1151,8 +1151,8 @@
         "items": [
           {
             "row": [
-              "assets/img/landings/retreat.png",
-              "assets/img/landings/retreat.gif"
+              "assets/img/landings/retreat.webp",
+              "assets/img/landings/retreat-anim.webp"
             ]
           }
         ]
@@ -1168,7 +1168,7 @@
   {
     "key": "freelance",
     "title": "Miscellaneous freelance projects",
-    "thumb": "assets/img/freelance/thumb.png",
+    "thumb": "assets/img/freelance/thumb.webp",
     "source": "https://malynkadesign.super.site/miscellaneous-freelance-projects",
     "page": true,
     "tag": "",
@@ -1189,7 +1189,7 @@
             "p": "Redesigned a global SaaS platform and marketing website, unifying user experience across web and app. Conducted research and testing to uncover usability gaps, built a scalable design system, and created marketing materials supporting new product launches."
           },
           {
-            "img": "assets/img/freelance/01.png"
+            "img": "assets/img/freelance/01.webp"
           },
           {
             "chips": [
@@ -1215,7 +1215,7 @@
             "p": "Designed an interactive data visualisation dashboard for a college aggregator platform, helping users compare institutions by metrics like tuition, acceptance rate, and graduation outcomes. Focused on clarity, accessibility, and insight-driven presentation to support informed decision-making."
           },
           {
-            "img": "assets/img/freelance/02.png"
+            "img": "assets/img/freelance/02.webp"
           },
           {
             "chips": [
@@ -1238,7 +1238,7 @@
             "p": "Performed a comprehensive usability audit of a task management platform, identifying UX friction points and structural inconsistencies. Delivered actionable recommendations with priority mapping and an interface improvement plan."
           },
           {
-            "img": "assets/img/freelance/03.png"
+            "img": "assets/img/freelance/03.webp"
           },
           {
             "chips": [
@@ -1262,7 +1262,7 @@
             "p": "Developed a clear, modern visual style and prototypes for an iOS app, aligning the product’s look and feel with brand values and service goals."
           },
           {
-            "img": "assets/img/freelance/04.png"
+            "img": "assets/img/freelance/04.webp"
           },
           {
             "chips": [
@@ -1286,7 +1286,7 @@
             "p": "Designed responsive dashboards that simplify complex insurance data visualisation. Established a style guide and validated design choices through testing to improve clarity and usability."
           },
           {
-            "img": "assets/img/freelance/05.png"
+            "img": "assets/img/freelance/05.webp"
           },
           {
             "chips": [
@@ -1311,7 +1311,7 @@
             "p": "Created a cross-platform booking experience with a soothing visual tone and streamlined navigation, reducing booking time and improving user satisfaction."
           },
           {
-            "img": "assets/img/freelance/06.png"
+            "img": "assets/img/freelance/06.webp"
           },
           {
             "chips": [
@@ -1336,7 +1336,7 @@
             "p": "Defined UX direction and built a fully responsive website highlighting IoT products and use cases, combining modern aesthetics with clarity to support lead generation."
           },
           {
-            "img": "assets/img/freelance/07.png"
+            "img": "assets/img/freelance/07.webp"
           },
           {
             "chips": [
@@ -1361,7 +1361,7 @@
             "p": "Ran focused UX research and usability testing to refine the form creation flow, improving task completion rates and overall usability."
           },
           {
-            "img": "assets/img/freelance/08.png"
+            "img": "assets/img/freelance/08.webp"
           },
           {
             "chips": [
@@ -1386,7 +1386,7 @@
             "p": "Designed a high-converting landing page supported by visual research and a modular component library, helping the client strengthen digital presence and conversion."
           },
           {
-            "img": "assets/img/freelance/09.png"
+            "img": "assets/img/freelance/09.webp"
           },
           {
             "chips": [

@@ -50,38 +50,38 @@ const toCard = (p, i) => {
 };
 const WORK = [...MAIN.map(toCard), ...EXTRAS.map((p, i) => ({ ...toCard(p, i), year: 'Extra' }))];
 const APPS = [
-  { n: 'Warden RPG', t: 'An RPG-style browser game', h: 25, url: 'https://warden-rpg.onrender.com', img: 'assets/img/apps/warden.png' },
-  { n: 'Kanbi Kitchen', t: 'Plan your meals on a kanban board', h: 150, url: 'https://kanbi-kitchen.onrender.com/', img: 'assets/img/apps/kanbi.png' },
-  { n: 'OpenWay', t: 'Concept of an accessibility travel app', h: 215, url: 'https://wired-clever-42385107.figma.site/', img: 'assets/img/apps/openway.png' },
+  { n: 'Warden RPG', t: 'An RPG-style browser game', h: 25, url: 'https://warden-rpg.onrender.com', img: 'assets/img/apps/warden.webp' },
+  { n: 'Kanbi Kitchen', t: 'Plan your meals on a kanban board', h: 150, url: 'https://kanbi-kitchen.onrender.com/', img: 'assets/img/apps/kanbi.webp' },
+  { n: 'OpenWay', t: 'Concept of an accessibility travel app', h: 215, url: 'https://wired-clever-42385107.figma.site/', img: 'assets/img/apps/openway.webp' },
 ];
 /* Teaching, mentoring and lectures — from the user's own "About me" page. Add an `img` path to show a photo. */
 const TALKS = [
   { type: 'Course', org: 'Prometheus', title: 'UX/UI design basic', date: '2022 – present', text: 'Course in partnership with Prometheus.', tags: ['Course', 'UX/UI'] },
-  { type: 'Course', org: 'Apollo Design School', title: 'CJM for beginners', date: '2023', text: 'Customer journey mapping for beginners, for Apollo Design School.', img: 'assets/img/talks/cjm.jpg', tags: ['Course', 'CJM'] },
+  { type: 'Course', org: 'Apollo Design School', title: 'CJM for beginners', date: '2023', text: 'Customer journey mapping for beginners, for Apollo Design School.', img: 'assets/img/talks/cjm.webp', tags: ['Course', 'CJM'] },
   { type: 'Course', org: 'Apollo Design School', title: 'Decision making in UX design', date: '2023', text: 'Decision making in UX design, for Apollo Design School.', tags: ['Course', 'UX'] },
   { type: 'Course', org: 'Apollo Design School', title: 'Usability testing', date: '2023', text: 'Usability testing, for Apollo Design School.', tags: ['Course', 'Research'] },
-  { type: 'Course', org: 'Apollo Design School', title: 'UX Diagrams', date: '2022', text: 'UX diagrams, for Apollo Design School.', img: 'assets/img/talks/diagrams.jpg', tags: ['Course', 'UX'] },
+  { type: 'Course', org: 'Apollo Design School', title: 'UX Diagrams', date: '2022', text: 'UX diagrams, for Apollo Design School.', img: 'assets/img/talks/diagrams.webp', tags: ['Course', 'UX'] },
   { type: 'Lecture', org: 'Pixlab Lviv', title: 'UX Portfolio', date: '2022', text: 'Lecture on building a UX portfolio, at Pixlab Lviv.', tags: ['Lecture', 'Portfolio'] },
   { type: 'Mentor & Lecturer', org: 'Apollo Design School', title: 'Apollo UI/UX Intro', date: '2021 – 2022', text: 'Mentor and lecturer on the UI/UX intro programme.', tags: ['Mentoring', 'UI/UX'] },
-  { type: 'Lecture', org: 'Apollo Design School', title: 'UX Portfolio', date: '2021', text: 'Lecture on building a UX portfolio, for Apollo Design School.', img: 'assets/img/talks/portfolio.jpg', tags: ['Lecture', 'Portfolio'] },
+  { type: 'Lecture', org: 'Apollo Design School', title: 'UX Portfolio', date: '2021', text: 'Lecture on building a UX portfolio, for Apollo Design School.', img: 'assets/img/talks/portfolio.webp', tags: ['Lecture', 'Portfolio'] },
   { type: 'Course', org: 'Apollo Design School', title: 'Diagrams for UX', date: '2021', text: 'Diagrams for UX, for Apollo Design School.', tags: ['Course', 'UX'] },
-  { type: 'Course', org: 'Apollo Design School', title: 'Data visualization for UX', date: '2021', text: 'Data visualization for UX, for Apollo Design School.', img: 'assets/img/talks/dataviz.jpg', tags: ['Course', 'Data viz'] },
-  { type: 'Lecture', org: 'UCU University Lviv', title: 'Design estimations', date: '2021', text: 'Design estimations, for UCU University Lviv.', img: 'assets/img/talks/estimations.jpg', tags: ['Lecture', 'Estimation'] },
+  { type: 'Course', org: 'Apollo Design School', title: 'Data visualization for UX', date: '2021', text: 'Data visualization for UX, for Apollo Design School.', img: 'assets/img/talks/dataviz.webp', tags: ['Course', 'Data viz'] },
+  { type: 'Lecture', org: 'UCU University Lviv', title: 'Design estimations', date: '2021', text: 'Design estimations, for UCU University Lviv.', img: 'assets/img/talks/estimations.webp', tags: ['Lecture', 'Estimation'] },
   { type: 'Mentor & Lecturer', org: 'Amplii', title: 'UI-UX Basic', date: '2021', text: 'Programme for teens aged 13–14. Mentor and lecturer.', tags: ['Mentoring', 'Teens'] },
   { type: 'Mentor & Lecturer', org: 'LITS', title: 'UX-UI Advanced', date: '2020 – 2021', text: 'Advanced UX-UI programme. Mentor and lecturer.', tags: ['Mentoring', 'UX/UI'] },
   { type: 'Mentor & Lecturer', org: 'LITS', title: 'UX-UI Basic', date: '2020 – 2021', text: 'Basic UX-UI programme. Mentor and lecturer.', tags: ['Mentoring', 'UX/UI'] },
   { type: 'Lecture', org: 'LNU & NULP universities', title: 'Design Thinking', date: '2019', text: 'Design thinking for university lecturers at LNU and NULP.', tags: ['Lecture', 'Design thinking'] },
-  { type: 'Course', org: 'Apollo Design School', title: 'Design sprint (basic)', date: '2019', text: 'Basic design sprint, for Apollo Design School.', img: 'assets/img/talks/sprint.jpg', tags: ['Course', 'Design sprint'] },
-  { type: 'Workshop', org: 'Projector Lviv Design School', title: 'Accessible design workshop', date: '2018', text: 'Accessible design workshop, for Projector Lviv Design School.', img: 'assets/img/talks/accessible.jpg', tags: ['Workshop', 'Accessibility'] },
-  { type: 'Lecture', org: 'OffGrid Design School', title: "Why your portfolio doesn't work?", date: '10 Sept', text: 'Lecture on UX portfolios, at OffGrid Design School.', tags: ['Lecture', 'Portfolio'], img: 'assets/img/talks/offgrid.jpg' },
-  { type: 'Lecture', org: 'Apollo Design School', title: 'UX Mapping', date: '7 July', text: 'UX mapping lecture.', tags: ['Lecture', 'UX'], img: 'assets/img/talks/mapping.jpg' },
-  { type: 'Webinar', org: 'Prometheus', title: 'UX vs UI', date: '14 Dec', text: 'Webinar on the difference between UX and UI and how the work is specific to each.', tags: ['Webinar', 'UX/UI'], img: 'assets/img/talks/uxui.jpg' },
+  { type: 'Course', org: 'Apollo Design School', title: 'Design sprint (basic)', date: '2019', text: 'Basic design sprint, for Apollo Design School.', img: 'assets/img/talks/sprint.webp', tags: ['Course', 'Design sprint'] },
+  { type: 'Workshop', org: 'Projector Lviv Design School', title: 'Accessible design workshop', date: '2018', text: 'Accessible design workshop, for Projector Lviv Design School.', img: 'assets/img/talks/accessible.webp', tags: ['Workshop', 'Accessibility'] },
+  { type: 'Lecture', org: 'OffGrid Design School', title: "Why your portfolio doesn't work?", date: '10 Sept', text: 'Lecture on UX portfolios, at OffGrid Design School.', tags: ['Lecture', 'Portfolio'], img: 'assets/img/talks/offgrid.webp' },
+  { type: 'Lecture', org: 'Apollo Design School', title: 'UX Mapping', date: '7 July', text: 'UX mapping lecture.', tags: ['Lecture', 'UX'], img: 'assets/img/talks/mapping.webp' },
+  { type: 'Webinar', org: 'Prometheus', title: 'UX vs UI', date: '14 Dec', text: 'Webinar on the difference between UX and UI and how the work is specific to each.', tags: ['Webinar', 'UX/UI'], img: 'assets/img/talks/uxui.webp' },
 ].map((t) => ({ ...t, eyebrow: `${t.type} · ${t.org}` }));
 /* Writing: books and articles from the user's own portfolio site (links go to Amazon and Medium). */
 const BOOKS = [
-  { title: 'UX Design Essential Handbook: Beginner to Junior Designer', url: 'https://www.amazon.com/dp/B0BSD3LRRR', img: 'assets/img/writing/book-1.png' },
-  { title: 'UX Design Essential Handbook: Junior to Middle Designer', url: 'https://www.amazon.com/dp/B0BW2ZKMQ9', img: 'assets/img/writing/book-2.jpg' },
-  { title: "Product Design Workshops: Beginner's Guide", url: 'https://amzn.to/3LdZwqa', img: 'assets/img/writing/book-3.png' },
+  { title: 'UX Design Essential Handbook: Beginner to Junior Designer', url: 'https://www.amazon.com/dp/B0BSD3LRRR', img: 'assets/img/writing/book-1.webp' },
+  { title: 'UX Design Essential Handbook: Junior to Middle Designer', url: 'https://www.amazon.com/dp/B0BW2ZKMQ9', img: 'assets/img/writing/book-2.webp' },
+  { title: "Product Design Workshops: Beginner's Guide", url: 'https://amzn.to/3LdZwqa', img: 'assets/img/writing/book-3.webp' },
 ];
 const ARTICLES = [
   ['Agentic workflows for Designers: How to build your own AI design team', 'AI-powered', 'https://medium.com/@uxraspberry/agentic-workflows-for-designers-how-to-build-your-own-ai-design-team-6334f0adae5a'],
@@ -113,11 +113,11 @@ const PLAY = [
 ];
 const JOURNEY = [
   ['16 ~', 'Freelance designer', 'Experience Designer', 'since Jul 2016', '', ['As a freelance designer, I cooperate with startups and exciting challenging projects to enhance my diversity and versatility as a UX specialist.', 'For freelance projects, my key fields of interest are SaaS, CRM, data visualization, and complex systems.', 'Domains: Fintech, Form builder, Consumer management,  Education mobile startup, Insurance, Converting landings and company websites,  B2B wellness.'], '0%', 0],
-  ['19 - 21', 'EPAM Systems', 'Experience Designer', 'Jan 2019 - Nov 2021', '', ['As a Mid-Level UX Designer, I have extensive experience working in both team and solo settings.', 'I have been a valuable member of a 9+ person design team, collaborating with cross-functional teams to deliver innovative solutions for complex projects.', 'Domains: Marketing and advertisement, Resource Management, Telecommuting, and meeting products'], '16%', 82],
+  ['18 - 21', 'EPAM Systems', 'Experience Designer', 'Dec 2018 - Oct 2021', '', ['Driving strategic collaboration with global stakeholders to deliver scalable design solutions for enterprise-grade products. Orchestrating the end-to-end design lifecycle, from discovery and requirement engineering to the governance of multi-platform design systems.', 'Domains: Marketing and advertisement, Resource Management, Telecommuting, and meeting products.'], '16%', 82],
   ['19 ~', 'Various schools and companies', 'UX educator', 'Jan 2019 - present', '', ['Since 2018 I\'ve been educating in various courses and design schools in Ukraine.', 'Including complex programs, single lectures and workshops, and my own educational program I started in 2022.'], '32%', 164],
-  ['21 - 22', 'EPAM Systems', 'Senior Experience Designer', 'Nov 2021 - Jun 2022', '', ['As a Senior Experience Designer, I was responsible for leading a data-heavy Skill Mapping project.', 'My expertise in user experience design and system analysis allowed me to effectively balance design aesthetics with technical accuracy, resulting in a valuable tool for the organization which was transformed into API and is now reused by 11 enterprise products.', 'Domains: Skill Mapping, CV parsing'], '48%', 246],
+  ['21 - 22', 'EPAM Systems', 'Senior Experience Designer', 'Oct 2021 - May 2022', '', ['Leading complex enterprise initiatives, translating domain-heavy requirements into scalable design solutions across discovery, delivery, and design-system governance.'], '48%', 246],
   ['22 ~', 'Fintech product (consulting)', 'Consultant / UX Designer', 'Jan 2022 - present', '', ['Our initial collaboration was built on consultancy and audit for the improvement of the product but grow into a long collaboration.', 'The company provides products and services for financial managers in trade management, ManCo, private debt, and more.', 'Domain: Financial management, private debt.'], '58%', 328],
-  ['22 ~', 'EPAM Systems', 'Lead Experience Designer', 'Jun 2022 - present', '', ['As a lead designer, I managed a small team and was responsible for overseeing the design process for complex projects.', 'I collaborated with cross-functional teams to ensure that all design deliverables met both the business and user needs.', 'Domains: Skill Mapping, Resource allocation, Personality (psychological) assessment', 'Also: Performing as People Manager for 4 designers, Coordinating educational program for designers'], '68%', 410],
+  ['22 ~', 'EPAM Systems', 'Lead User Experience Designer', 'June 2022 - present', '', ['Driving strategic collaboration with global stakeholders to deliver scalable design solutions for enterprise-grade products. Orchestrating the end-to-end design lifecycle, from discovery and requirement engineering to the governance of multi-platform design systems.', 'Leading on demand cloud computing system provider (Seismic studio): conversion of raw seismic data through workflows of algorithms from different providers, analysis and interpretation to provide insights and visualisations. Working in a complex domain for a flagman product.', "American company's largest manufacturer of custom software (Skills Data management system): unified the experience of different user groups in authoring of skill taxonomy. Work with visualization of complex data, managing compact design system, designing in close contact with end-users.", "American company's largest manufacturer of custom software (Resource planning Portal): transformation of numerical data into visualizations and charts. Following design system guidelines, user research, usability testing of existing applications, research activities."], '68%', 410],
 ];
 
 
@@ -197,7 +197,7 @@ pages['home.html'] = page({ title: `${ME.name} | ${ME.role} Portfolio`, nav: 'ho
     <p class="eyebrow">A bit about me</p>
     <h2 class="display">Design is how I think.<br>Building is how I prove it.</h2>
     <div class="teaser__row">
-      <div class="teaser__photo teaser__photo--wide"><img src="assets/img/about/long.jpg" alt="${ME.name} giving a talk" loading="lazy"></div>
+      <div class="teaser__photo teaser__photo--wide"><img src="assets/img/about/long.webp" alt="${ME.name} giving a talk" loading="lazy"></div>
       <div><p>Being a designer with an engineering and QA background, I've always felt like I'm in a different room. Now that's my business advantage: I spot risks early, speak the language of developers, and ship designs that hold up in production.</p><a class="btn" href="about.html">Learn More About ${ME.name.split(' ')[0]}</a></div>
     </div>
     <div class="certs">
@@ -272,7 +272,7 @@ pages['home.html'] = page({ title: `${ME.name} | ${ME.role} Portfolio`, nav: 'ho
     <p class="sub-lg">Innovations and finding the best solutions to unknown problems.</p>
     <div class="collage">
       <button class="note" data-note style="--x:1%;--y:0px;--w:34%;--r:-1.5deg;--bd:#c9a9f5"><b>Devin · StudentsNumbers</b>Really enjoyed working with Anastasiya! She's professional, talented, and very easy to communicate with. Hope to work with her again soon.</button>
-      <figure class="collage__photo"><img src="assets/img/about/workshop.jpg" alt="Anastasiya presenting an AI design workshop to a team, with the exercise on a large screen" loading="lazy"><figcaption>AI design workshop, EPAM</figcaption></figure>
+      <figure class="collage__photo"><img src="assets/img/about/workshop.webp" alt="Anastasiya presenting an AI design workshop to a team, with the exercise on a large screen" loading="lazy"><figcaption>AI design workshop, EPAM</figcaption></figure>
       <button class="note note--sticky" data-note style="--x:66%;--y:0px;--w:33%;--r:2deg"><b>ServiceGopher</b>One of my designers freelancers to work with. The final product is always perfect. Anastasiya is super patient and quickly incorporates feedback and provides valuable suggestions as well.</button>
       <button class="note note--sticky" data-note style="--x:3%;--y:190px;--w:33%;--r:1.5deg"><b>Tatsiana · mentee</b>I had the opportunity to work with Anastasiya through the Design Mentorship. She is an excellent professional in design. Anastasiya also has perfect communication skills. Working with her was a very productive experience.</button>
       <button class="note" data-note style="--x:67%;--y:490px;--w:31%;--r:2.5deg;--bd:#f4a261"><b>Mike · EMF</b>Anastasiya has been a pleasure to work with. She continues to deliver on time and is clear about expectations. Her ability to work in areas outside of her comfort zone is a great quality to have. Feedback is always acknowledged and applied when applicable. Thanks!</button>
@@ -326,7 +326,7 @@ pages['about.html'] = page({ title: `About ${ME.name} | ${ME.role}`, nav: 'about
       <div class="about-actions"><a class="btn" href="${ME.linkedin}" target="_blank" rel="noopener">${svg('linkedin')}LinkedIn</a></div>
     </div>
     <div class="about-aside">
-      <div class="portrait-wrap"><div class="portrait"><img src="assets/img/about/01.png" alt="${ME.name}"></div>${existsSync(join(root, 'assets/img/about/nng-badge.png')) ? `<img class="portrait__badge" src="assets/img/about/nng-badge.png" alt="Nielsen Norman Group UX Certified badge">` : ''}</div>
+      <div class="portrait-wrap"><div class="portrait"><img src="assets/img/about/01.webp" alt="${ME.name}"></div>${existsSync(join(root, 'assets/img/about/nng-badge.webp')) ? `<img class="portrait__badge" src="assets/img/about/nng-badge.webp" alt="Nielsen Norman Group UX Certified badge">` : ''}</div>
       <div class="edu"><h2>Education</h2><ul>
         <li><b>Bachelor's degree</b><span>Computer Science</span></li>
         <li><b>Master's degree</b><span>System Analysis and Decision Making Systems</span></li>
@@ -364,7 +364,7 @@ pages['about.html'] = page({ title: `About ${ME.name} | ${ME.role}`, nav: 'about
   </ol>
     </div>
     <div class="aid__col aid__col--vis">
-  <figure class="fig aid__fig"><img src="assets/img/about/ai-workflow.png" alt="Pocket UX, the AI-powered design workflow: five lanes (my work, AI skills, AI agents, gates) across Discover, Define, Design, Validate, Deliver and Improve" loading="lazy"><figcaption>The full workflow. Orange is my work and my decisions. Blue is AI orchestration. Dashed boxes are agents running in parallel. Dashed orange lines are gates where I stop and decide.</figcaption></figure>
+  <figure class="fig aid__fig"><img src="assets/img/about/ai-workflow.webp" alt="Pocket UX, the AI-powered design workflow: five lanes (my work, AI skills, AI agents, gates) across Discover, Define, Design, Validate, Deliver and Improve" loading="lazy"><figcaption>The full workflow. Orange is my work and my decisions. Blue is AI orchestration. Dashed boxes are agents running in parallel. Dashed orange lines are gates where I stop and decide.</figcaption></figure>
     </div>
   </div>
   <div class="aid__split aid__split--2">
@@ -428,7 +428,7 @@ pages['about.html'] = page({ title: `About ${ME.name} | ${ME.role}`, nav: 'about
     <div><h3 class="sub">I like to mentor.</h3>
     <p>I mentor and teach aspiring designers, including through my own design learning program for Ukrainians 🇺🇦.</p></div>
   </div>
-  <div class="gallery"><figure><img src="assets/img/about/photos/deer.jpg" alt="Spotted deer lying in the grass, seen from above" loading="lazy"></figure><figure><img src="assets/img/about/photos/stairs.jpg" alt="White spiral staircase around a tree in a courtyard" loading="lazy"></figure><figure><img src="assets/img/about/photos/fjord-reflection.jpg" alt="Misty fjord with mountains reflected in still water" loading="lazy"></figure><figure><img src="assets/img/about/photos/fjord-portrait.jpg" alt="Green hillside meeting a calm, misty fjord" loading="lazy"></figure><figure><img src="assets/img/about/photos/wheat.jpg" alt="Close-up of wheat ears, shot from above" loading="lazy"></figure><figure><img src="assets/img/about/photos/field.jpg" alt="Wildflowers in a golden field under a cloudy blue sky" loading="lazy"></figure></div>
+  <div class="gallery"><figure><img src="assets/img/about/photos/deer.webp" alt="Spotted deer lying in the grass, seen from above" loading="lazy"></figure><figure><img src="assets/img/about/photos/stairs.webp" alt="White spiral staircase around a tree in a courtyard" loading="lazy"></figure><figure><img src="assets/img/about/photos/fjord-reflection.webp" alt="Misty fjord with mountains reflected in still water" loading="lazy"></figure><figure><img src="assets/img/about/photos/fjord-portrait.webp" alt="Green hillside meeting a calm, misty fjord" loading="lazy"></figure><figure><img src="assets/img/about/photos/wheat.webp" alt="Close-up of wheat ears, shot from above" loading="lazy"></figure><figure><img src="assets/img/about/photos/field.webp" alt="Wildflowers in a golden field under a cloudy blue sky" loading="lazy"></figure></div>
 </div></section>
 
 </main>
@@ -530,7 +530,10 @@ for (const c of PROJECTS.filter((p) => p.page)) {
 /* ====================================================================
    4. WRITE
    ==================================================================== */
+const imgHints = (html) => html
+  .replace(/<img\b(?![^>]*\bloading=)/g, '<img loading="lazy"')
+  .replace(/<img\b(?![^>]*\bdecoding=)/g, '<img decoding="async"');
 for (const [file, html] of Object.entries(pages)) {
-  const out = join(root, file); mkdirSync(dirname(out), { recursive: true }); writeFileSync(out, html);
+  const out = join(root, file); mkdirSync(dirname(out), { recursive: true }); writeFileSync(out, imgHints(html));
 }
 console.log('built', Object.keys(pages).length, 'pages');
