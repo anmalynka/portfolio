@@ -658,7 +658,8 @@ main > section { margin-bottom: 40px; }
 .app-tile:nth-child(5n+3).is-on { box-shadow: inset 0 0 0 2px #14a360; background: #dcf8ea; }
 .app-tile:nth-child(5n+4).is-on { box-shadow: inset 0 0 0 2px #d9a400; background: #fff4c7; }
 .note--sticky:nth-of-type(odd) { background: #ffd8ef; }
-.note--sticky:nth-of-type(even) { background: #d6ecff; }
+.note--sticky:nth-of-type(even) { background: var(--mint); }
+.collage .note--sticky:last-of-type { background: #d6ecff; }
 .chip { background: #fffdfa; color: #1c2b33; border: 2px solid var(--pc, #00c4d8); }
 .chip:nth-child(7n+1) { --pc: #ff6eff; }
 .chip:nth-child(7n+2) { --pc: #00c4d8; }
