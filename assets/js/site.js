@@ -298,4 +298,24 @@
     }), { threshold: 0.2 });
     items.forEach((li) => io.observe(li));
   }
+
+  const tourFrame = $('.aid__tour-frame iframe');
+  if (tourFrame) {
+    const mobile = matchMedia('(max-width: 720px)');
+    let reportedHeight = 0;
+    const fit = () => {
+      if (!mobile.matches) { tourFrame.style.height = ''; return; }
+      if (reportedHeight > 0) tourFrame.style.height = Math.max(420, Math.min(reportedHeight, 5000)) + 'px';
+    };
+    addEventListener('message', (e) => {
+      if (e.source !== tourFrame.contentWindow) return;
+      if (!e.data || e.data.type !== 'pocket-tour-height') return;
+      const next = Number(e.data.height);
+      if (!Number.isFinite(next) || next < 1) return;
+      reportedHeight = Math.ceil(next);
+      fit();
+    });
+    mobile.addEventListener('change', fit);
+    tourFrame.addEventListener('load', fit);
+  }
 })();

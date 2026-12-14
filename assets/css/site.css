@@ -1193,6 +1193,7 @@ html { scrollbar-gutter: stable; overflow-y: scroll; }
 .aid__tour-frame figcaption { padding: 12px 18px 14px; font: 500 13px/1.5 var(--sans); color: #c9ced8; background: #15151d; }
 @media (max-width: 720px) {
   .aid__tour-frame iframe { height: 68vh; min-height: 420px; }
+  .aid__tour-frame figcaption { display: none; }
 }
 
 .aid__roles { margin: 10px 0 14px 1.2em; padding: 0; list-style: disc; }
