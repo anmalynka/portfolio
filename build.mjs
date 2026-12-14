@@ -374,7 +374,7 @@ pages['about.html'] = page({ title: `About ${ME.name} | ${ME.role}`, nav: 'about
         <h3 class="sub">See the factory in motion.</h3>
         <p class="aid__p">A 3D tour of Pocket Design Factory: one ticket moving through intake, specialist agents, review gates, evidence and publication.</p>
       </div>
-      <a class="btn btn--green" href="assets/demos/pocket-design-factory-tour.html" target="_blank" rel="noopener">Open full screen ${svg('arrow')}</a>
+      <a class="btn btn--green" href="assets/demos/pocket-design-factory-tour.html">Open full screen ${svg('arrow')}</a>
     </div>
     <figure class="aid__tour-frame">
       <iframe src="assets/demos/pocket-design-factory-tour.html" title="Interactive 3D tour of Pocket Design Factory" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
