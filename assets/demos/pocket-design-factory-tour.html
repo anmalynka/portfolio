@@ -5100,7 +5100,7 @@ function renderCard(s) {
       const key = inn.querySelector('ol.skey'); if (key) (key.classList.contains('one') ? top : main).appendChild(key);
       if (nxt) foot.appendChild(nxt);
       [...inn.children].filter(el => el !== top && el !== foot && el !== main).forEach(el => dBody.appendChild(el));
-      if (dBody.children.length) { det.innerHTML = '<summary>Details</summary>'; det.appendChild(dBody); det.open = (dBody.textContent || '').trim().length <= 260; main.appendChild(det); }
+      if (dBody.children.length) { det.innerHTML = '<summary>Details</summary>'; det.appendChild(dBody); det.open = !matchMedia('(max-width:860px)').matches; main.appendChild(det); }
       inn.appendChild(top); inn.appendChild(main); inn.appendChild(foot);
     } }
   countUp(dk);
