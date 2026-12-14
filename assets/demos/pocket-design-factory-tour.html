@@ -3,11 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="../css/fonts.css">
 <title>AI factory tour</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: an engineering diorama, calm and exact, presented live to a client
    IDEA: the team's AI factory as one production line: one station per step, the work item travels forward and grows
@@ -268,9 +265,11 @@ body.free .mmap{opacity:.85}
 body.free .dk{display:none}
 /* the tool bar: near-black on the light page, a deeper blue on the dark one */
 .sctl{position:absolute;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:flex;align-items:center;gap:4px;width:max-content;max-width:calc(100vw - 32px);padding:6px;border-radius:var(--radius-full);background:var(--bar);border:1px solid rgb(255 255 255 / .08);box-shadow:0 1px 2px rgb(0 0 0 / .18),0 10px 28px rgb(0 0 0 / .26);pointer-events:auto}
-.sctl button{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;min-width:40px;padding:0 16px;border:0;border-radius:var(--radius-full);background:transparent;color:var(--neutral-400);font:600 var(--font-sm)/1 var(--font);white-space:nowrap;cursor:pointer;transition:background .15s,color .15s,filter .15s}
-.sctl button:hover{background:rgb(255 255 255 / .1);color:#fff}
-.sctl button:focus-visible{outline:2px solid var(--brand-200);outline-offset:3px}
+.sctl button,.sctl .sback{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;min-width:40px;padding:0 16px;border:0;border-radius:var(--radius-full);background:transparent;color:var(--neutral-400);font:600 var(--font-sm)/1 var(--font);white-space:nowrap;text-decoration:none;cursor:pointer;transition:background .15s,color .15s,filter .15s}
+.sctl .sback{display:none}
+body.standalone .sctl .sback{display:inline-flex}
+.sctl button:hover,.sctl .sback:hover{background:rgb(255 255 255 / .1);color:#fff}
+.sctl button:focus-visible,.sctl .sback:focus-visible{outline:2px solid var(--brand-200);outline-offset:3px}
 .sctl button[aria-pressed=true]{background:#fff;color:var(--neutral-900)}
 .sctl .icon{width:18px;height:18px}
 .sctl .ti{padding:0;width:40px}
@@ -824,7 +823,7 @@ body.hero-slide .dkhead{opacity:0;visibility:hidden}
 .dkhead{gap:0}
 
 /* =================== portfolio look: cream page, green accent, flat, no gradients =================== */
-:root:root{color-scheme:light;--font:'DM Sans','Plus Jakarta Sans',ui-sans-serif,system-ui,sans-serif;--display:'Plus Jakarta Sans','DM Sans',ui-sans-serif,system-ui,sans-serif;
+:root:root{color-scheme:light;--font:'DM Sans',system-ui,sans-serif;--display:'Plus Jakarta Sans',system-ui,sans-serif;
 --foreground:#344054;--card:#fffdf9;--muted:#f9f4ed;--muted-foreground:#4c6763;
 --primary:#02594e;--primary-foreground:#fff;--primary-accent:#02594e;--primary-soft-foreground:#02594e;--brand-mark:#02594e;--focus:#02594e;
 --accent:#e4e2da;--border:#e4e2da;--hairline:#d9d5ca;--hairline-strong:#c5c0b2;--bar:#344054;--pin:rgb(255 253 249 / .96);
@@ -922,7 +921,48 @@ body,.dk h2,.dk .lede{font-family:var(--font)}
 
 .dk.hero.end .hband,.dk.hero.end .hppl,.dk.hero.end .hrecap,.dk.hero.end .hnext{display:none!important}
 
-@media(max-width:860px){#app{height:auto!important}#scene{height:clamp(360px,100vw,520px)!important}#standUI{position:static!important;inset:auto!important;padding-bottom:12px!important}.sbar{position:static!important;left:auto!important;right:auto!important;top:auto!important;margin:10px 12px 0!important}.dkhead{position:static!important;left:auto!important;top:auto!important;margin:10px 12px 0!important;width:max-content;max-width:calc(100% - 24px)}.dk{position:static!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:auto!important;max-height:none!important;margin:10px 12px!important;display:block!important}.dk>.in{max-height:none!important;overflow:visible!important}.sctl{position:static!important;left:auto!important;bottom:auto!important;transform:none!important;margin:0 auto 12px!important}.dkpick{position:fixed!important;bottom:64px!important}.toast{position:fixed!important}.dk.stepcard>.in{height:auto!important;max-height:none!important;overflow:visible!important}.dk.stepcard .dkmain{max-height:none!important;min-height:0!important;overflow:visible!important}.dk.stepcard .dkfoot .schema{max-height:none!important}.dk.stepcard .dkfoot .next{display:block!important}.dk .skey{display:grid!important;max-height:none!important;overflow:visible!important}.dk.stepcard .skey{display:grid!important}.pin.crate span{display:inline!important;max-width:112px;overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:860px){
+  :root{--map-h:clamp(220px,40dvh,280px)}
+  #app{height:auto!important;display:block}
+  main{position:static}
+  .view{position:static;overflow:visible}
+  #v-line.on{display:block}
+  #scene{height:var(--map-h)!important;min-height:0!important}
+  #standUI{position:relative!important;inset:auto!important;display:block;width:100%;padding:0 0 12px!important;pointer-events:none}
+  .sbar{position:absolute!important;left:12px!important;right:12px!important;top:calc(-1 * var(--map-h) + 8px)!important;padding:0!important;gap:3px;z-index:30}
+  .sbar span{height:3px}
+  .dkhead{display:none!important}
+  .dk{position:static!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:auto!important;max-height:none!important;margin:10px 10px 0!important;display:block!important;pointer-events:none}
+  .dk>.in{max-height:calc(100dvh - var(--map-h) - 54px)!important;overflow:auto!important;padding:12px 14px!important;border-radius:12px!important;box-shadow:0 0 0 1px var(--border)}
+  body.standalone .dk>.in{max-height:calc(100dvh - var(--map-h) - 104px)!important}
+  .dk .hd{display:block!important;margin:0 0 8px!important;padding:0!important;border:0!important}
+  .dk .section-title{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:6px!important;min-width:0!important;overflow:hidden!important;white-space:nowrap!important;font-size:11.5px!important;line-height:1.2!important}
+  .dk .section-title>.ch,.dk .section-title>span:not(.chip):not(.station-no){display:none!important}
+  .dk .section-title .chip,.dk .section-title .station-no{flex:0 1 auto!important;min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important}
+  .dk .section-title .station-no{margin-left:auto!important;flex:none!important;max-width:46%!important;color:var(--muted-foreground)!important}
+  .dk .hd h2{order:0!important;flex:none!important;margin:4px 0 0!important;font-size:clamp(18px,5vw,24px)!important;line-height:1.2!important}
+  .dk .next,.dk .dkfoot .next{display:none!important}
+  .dk .skey{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:2px 8px!important;font-size:11.5px!important;margin:6px 0 0!important;max-height:none!important;overflow:visible!important}
+  .dk .dkmore{margin:6px 0 0!important;padding-top:6px!important}
+  .dk .dkmore>summary{font-size:12px!important}
+  .dk .dkdet{margin-top:6px!important;font-size:12px!important;line-height:1.35!important}
+  .dk .dkdet p{margin:0 0 6px!important}
+  .dk .dkdet .xform{margin:0!important;gap:0!important}
+  .dk .dkdet .xf-node{padding:3px 0!important}
+  .dk.stepcard>.in{height:auto!important;max-height:calc(100dvh - var(--map-h) - 54px)!important;overflow:auto!important}
+  body.standalone .dk.stepcard>.in{max-height:calc(100dvh - var(--map-h) - 104px)!important}
+  .dk.stepcard .dkmain{max-height:none!important;min-height:0!important;overflow:visible!important;padding-right:0!important}
+  .dk.stepcard .dkfoot .schema{max-height:none!important}
+  .sctl{position:absolute!important;top:-52px!important;left:50%!important;bottom:auto!important;transform:translateX(-50%)!important;width:calc(100% - 20px)!important;max-width:none!important;margin:0!important;padding:4px!important;gap:2px!important;z-index:31}
+  body.standalone #standUI .sctl{position:sticky!important;top:auto!important;bottom:10px!important;left:auto!important;transform:none!important;margin:10px auto!important;z-index:40}
+  .sctl button,.sctl .sback{height:34px!important;min-width:34px!important;padding:0 10px!important;font-size:11.5px!important}
+  .sctl button>span,.sctl .sback span{display:none!important}
+  .sctl #sCount{min-width:54px!important;padding:0 4px!important}
+  .sctl .sep{height:18px!important;margin:0 2px!important}
+  .dkpick{position:absolute!important;left:12px!important;right:12px!important;top:calc(-1 * var(--map-h) + 40px)!important;bottom:auto!important;transform:none!important;width:auto!important;max-height:calc(var(--map-h) - 88px)!important;margin:0!important}
+  .toast{position:absolute!important;left:50%!important;top:calc(-1 * var(--map-h) + 42px)!important;transform:translateX(-50%)!important}
+  .pin.crate span{display:inline!important;max-width:112px!important;overflow:hidden!important;text-overflow:ellipsis!important}
+}
 
 </style>
 <style id="tour-brand-css"></style>
@@ -944,7 +984,7 @@ body,.dk h2,.dk .lede{font-family:var(--font)}
   <div class="dkhead"><div class="dk-team"><b id="dkTeam"></b><small id="dkEyebrow"></small></div></div>
   <article class="dk" id="dk" aria-live="polite"></article>
   <div class="dkpick" id="dkPick" hidden></div>
-  <div class="sctl" role="toolbar" aria-label="Presentation"><button id="sPrev" class="ti" aria-label="Previous slide" title="Previous slide (←)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button id="sCount" aria-label="All slides" title="All slides">1 / 1</button><button id="sNext" class="ti" aria-label="Next slide" title="Next slide (→)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button><span class="sep"></span><button id="sZoomOut" class="ti" aria-label="Zoom out" title="Zoom out (-)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6"/></svg></button><button id="sZoomIn" class="ti" aria-label="Zoom in" title="Zoom in (+)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6M11 8v6"/></svg></button><span class="sep"></span><button id="sPlay" aria-pressed="false" title="Autoplay (P)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>Autoplay</span></button><button id="sFree" aria-pressed="false" title="Free look (L)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.466 7.5C15.643 4.237 13.952 2 12 2 9.239 2 7 6.477 7 12s2.239 10 5 10c.342 0 .677-.069 1-.2"/><path d="m15.194 13.707 3.814 1.86-1.86 3.814"/><path d="M19 15.57c-1.804.885-4.274 1.43-7 1.43-5.523 0-10-2.239-10-5s4.477-5 10-5c4.838 0 8.873 1.718 9.8 4"/></svg><span>Free look</span></button><button id="sLoad" title="Load a team page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg><span>Load team page</span></button><button id="sFull" class="ti" aria-label="Full screen" title="Full screen (F)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></button></div>
+  <div class="sctl" role="toolbar" aria-label="Presentation"><a id="sBack" class="sback" href="../../about.html#ai-design" title="Back to site"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Back</span></a><button id="sPrev" class="ti" aria-label="Previous slide" title="Previous slide (←)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button id="sCount" aria-label="All slides" title="All slides">1 / 1</button><button id="sNext" class="ti" aria-label="Next slide" title="Next slide (→)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button><span class="sep"></span><button id="sZoomOut" class="ti" aria-label="Zoom out" title="Zoom out (-)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6"/></svg></button><button id="sZoomIn" class="ti" aria-label="Zoom in" title="Zoom in (+)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6M11 8v6"/></svg></button><span class="sep"></span><button id="sPlay" aria-pressed="false" title="Autoplay (P)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>Autoplay</span></button><button id="sFree" aria-pressed="false" title="Free look (L)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.466 7.5C15.643 4.237 13.952 2 12 2 9.239 2 7 6.477 7 12s2.239 10 5 10c.342 0 .677-.069 1-.2"/><path d="m15.194 13.707 3.814 1.86-1.86 3.814"/><path d="M19 15.57c-1.804.885-4.274 1.43-7 1.43-5.523 0-10-2.239-10-5s4.477-5 10-5c4.838 0 8.873 1.718 9.8 4"/></svg><span>Free look</span></button><button id="sLoad" title="Load a team page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg><span>Load team page</span></button><button id="sFull" class="ti" aria-label="Full screen" title="Full screen (F)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></button></div>
   <div class="toast" id="toast" hidden></div>
 </div>
 <div class="lightbox" id="lb" hidden><img alt=""><button aria-label="Close">✕</button></div>
@@ -2594,7 +2634,7 @@ document.getElementById('sZoomIn').addEventListener('click', () => zoomBy(.72));
 document.getElementById('sZoomOut').addEventListener('click', () => zoomBy(1.4));
 addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || /input|textarea/i.test((e.target || {}).tagName || '')) return; if (e.key === '+' || e.key === '=') zoomBy(.72); else if (e.key === '-' || e.key === '_') zoomBy(1.4); });
 // phone: the scene shows in the band between the header and the top of the card, wherever the card stands
-function phoneBand() { const h = sceneEl.clientHeight || innerHeight, ui = $('#standUI'); if (ui && getComputedStyle(ui).position === 'static') return {top:0, bot:h}; const s0 = sceneEl.getBoundingClientRect().top, hd = $('.dkhead'), top = (hd ? hd.getBoundingClientRect().bottom - s0 : 60) + 8, dk = $('#dk .in') || $('#dk'), ct = dk && dk.offsetHeight ? dk.getBoundingClientRect().top - s0 : h - 72 - h*.44; return {top, bot:Math.max(top + 120, Math.min(h, ct) - 8)}; }
+function phoneBand() { const h = sceneEl.clientHeight || innerHeight, ui = $('#standUI'); if ((ui && getComputedStyle(ui).position === 'static') || matchMedia('(max-width:860px)').matches) return {top:0, bot:h}; const s0 = sceneEl.getBoundingClientRect().top, hd = $('.dkhead'), top = (hd ? hd.getBoundingClientRect().bottom - s0 : 60) + 8, dk = $('#dk .in') || $('#dk'), ct = dk && dk.offsetHeight ? dk.getBoundingClientRect().top - s0 : h - 72 - h*.44; return {top, bot:Math.max(top + 120, Math.min(h, ct) - 8)}; }
 function sizeView() {
   const w = sceneEl.clientWidth, h = sceneEl.clientHeight; if (!w || !h) return;
   if (w !== sizeView.w || h !== sizeView.h) { renderer.setSize(w, h, false); sizeView.w = w; sizeView.h = h; } camera.aspect = w/h;
@@ -5047,7 +5087,7 @@ function renderCard(s) {
     return;
   }
   const ch = chapterOf(s), pn = s.w === 'plant' && s.stop && WORLDS.plant.obj[s.stop] ? WORLDS.plant.obj[s.stop].name : '', sub = s.sub ? s.sub[0].toUpperCase() + s.sub.slice(1) : '';
-  const eb = [s.actor ? actorChip(s.actor) : '', ch ? `<span class="ch">${E(ch)}</span>` : '', sub ? `<span>${E(sub)}</span>` : '', pn && pn !== ch && pn !== s.t ? `<span>${E(pn)}</span>` : ''].filter(Boolean).join('');
+  const eb = [s.actor ? actorChip(s.actor) : '', ch ? `<span class="ch">${E(ch)}</span>` : '', sub ? `<span class="station-no">${E(sub)}</span>` : '', pn && pn !== ch && pn !== s.t ? `<span>${E(pn)}</span>` : ''].filter(Boolean).join('');
   const apxEnd = s.appendix && tIdx === SL.length - 1 ? `<div class="end-apx" data-ui><span>${UI_IC.check}<b>End of Q&amp;A Appendix</b></span><div class="end-btns"><button data-end-act="thankyou">${UI_IC.arrowL}<span>Back to Thank you</span></button><button class="pri" data-end-act="restart">${UI_IC.restart}<span>Restart tour</span></button></div></div>` : '';
   dk.innerHTML = `<div class="in"><header class="hd"><p class="section-title eyebrow" data-ui>${eb}</p><h2${String(s.t || '').split(/\s+/).length > 4 ? ' class="long"' : ''}>${E(s.t)}</h2></header>${beforeBannerHTML(s)}${s.body}${apxEnd}</div>`;
   /* step cards: title, description and map stay put on top; the detail opens below (folded only when long); the next step sits at the bottom */
@@ -5766,6 +5806,7 @@ sizeView(); animate(T, 0); loop();
 </script>
 <script>
 (() => {
+  document.body.classList.add(window.parent === window ? 'standalone' : 'embedded');
   if (window.parent === window) return;
   const roots = ['app', 'standUI'].map((id) => document.getElementById(id)).filter(Boolean);
   const send = () => {
