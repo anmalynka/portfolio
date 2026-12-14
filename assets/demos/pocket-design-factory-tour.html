@@ -928,33 +928,32 @@ body,.dk h2,.dk .lede{font-family:var(--font)}
   .view{position:static;overflow:visible}
   #v-line.on{display:block}
   #scene{height:var(--map-h)!important;min-height:0!important}
-  #standUI{position:relative!important;inset:auto!important;display:block;width:100%;padding:0 0 12px!important;pointer-events:none}
+  #standUI{position:relative!important;inset:auto!important;display:block;width:100%;padding:0 0 8px!important;pointer-events:none}
   .sbar{position:absolute!important;left:12px!important;right:12px!important;top:calc(-1 * var(--map-h) + 8px)!important;padding:0!important;gap:3px;z-index:30}
   .sbar span{height:3px}
   .dkhead{display:none!important}
-  .dk{position:static!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:auto!important;max-height:none!important;margin:10px 10px 0!important;display:block!important;pointer-events:none}
-  .dk>.in{max-height:calc(100dvh - var(--map-h) - 54px)!important;overflow:auto!important;padding:12px 14px!important;border-radius:12px!important;box-shadow:0 0 0 1px var(--border)}
-  body.standalone .dk>.in{max-height:calc(100dvh - var(--map-h) - 104px)!important}
+  .dk{position:static!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:auto!important;max-height:none!important;margin:8px 10px 0!important;display:block!important;pointer-events:none}
+  .dk>.in{max-height:calc(100dvh - var(--map-h) - 54px)!important;overflow:auto!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+  .dk .dktop,.dk .dkmain,.dk .dkfoot{margin:0!important;padding:0!important;border:0!important}
   .dk .hd{display:block!important;margin:0 0 8px!important;padding:0!important;border:0!important}
+  .dk .lede{font-size:13.5px!important;line-height:1.35!important;margin:0 0 6px!important;min-height:0!important}
   .dk .section-title{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:6px!important;min-width:0!important;overflow:hidden!important;white-space:nowrap!important;font-size:11.5px!important;line-height:1.2!important}
   .dk .section-title>.ch,.dk .section-title>span:not(.chip):not(.station-no){display:none!important}
   .dk .section-title .chip,.dk .section-title .station-no{flex:0 1 auto!important;min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important}
   .dk .section-title .station-no{margin-left:auto!important;flex:none!important;max-width:46%!important;color:var(--muted-foreground)!important}
-  .dk .hd h2{order:0!important;flex:none!important;margin:4px 0 0!important;font-size:clamp(18px,5vw,24px)!important;line-height:1.2!important}
-  .dk .next,.dk .dkfoot .next{display:none!important}
-  .dk .skey{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:2px 8px!important;font-size:11.5px!important;margin:6px 0 0!important;max-height:none!important;overflow:visible!important}
-  .dk .dkmore{margin:6px 0 0!important;padding-top:6px!important}
+  .dk .hd h2{order:0!important;flex:none!important;margin:2px 0 6px!important;font-size:clamp(18px,5vw,22px)!important;line-height:1.2!important}
+  .dk .next,.dk p.next,.dk .dkfoot .next,.dk.stepcard .dkfoot .next{display:none!important}
+  .dk .skey,.dk.stepcard .dktop .skey{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:2px 8px!important;font-size:11.5px!important;margin:4px 0 0!important;max-height:none!important;overflow:visible!important}
+  .dk .dkmore{margin:6px 0 0!important;padding:0!important;border:0!important}
   .dk .dkmore>summary{font-size:12px!important}
   .dk .dkdet{margin-top:6px!important;font-size:12px!important;line-height:1.35!important}
   .dk .dkdet p{margin:0 0 6px!important}
   .dk .dkdet .xform{margin:0!important;gap:0!important}
   .dk .dkdet .xf-node{padding:3px 0!important}
   .dk.stepcard>.in{height:auto!important;max-height:calc(100dvh - var(--map-h) - 54px)!important;overflow:auto!important}
-  body.standalone .dk.stepcard>.in{max-height:calc(100dvh - var(--map-h) - 104px)!important}
   .dk.stepcard .dkmain{max-height:none!important;min-height:0!important;overflow:visible!important;padding-right:0!important}
   .dk.stepcard .dkfoot .schema{max-height:none!important}
   .sctl{position:absolute!important;top:-52px!important;left:50%!important;bottom:auto!important;transform:translateX(-50%)!important;width:calc(100% - 20px)!important;max-width:none!important;margin:0!important;padding:4px!important;gap:2px!important;z-index:31}
-  body.standalone #standUI .sctl{position:sticky!important;top:auto!important;bottom:10px!important;left:auto!important;transform:none!important;margin:10px auto!important;z-index:40}
   .sctl button,.sctl .sback{height:34px!important;min-width:34px!important;padding:0 10px!important;font-size:11.5px!important}
   .sctl button>span,.sctl .sback span{display:none!important}
   .sctl #sCount{min-width:54px!important;padding:0 4px!important}
