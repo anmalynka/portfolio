@@ -1184,6 +1184,17 @@ html { scrollbar-gutter: stable; overflow-y: scroll; }
   .aid__split:not(.aid__split--2) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); }
   .aid__split:not(.aid__split--2) .aid__col--vis { order: -1; }
 }
+.aid__tour { margin-top: 40px; }
+.aid__tour-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px; }
+.aid__tour-head .sub { margin-top: 0; }
+.aid__tour-head .aid__p { margin-bottom: 0; }
+.aid__tour-frame { margin: 16px 0 0; padding: 0; overflow: hidden; border-radius: 16px; background: #0e1114; border: 1px solid #262b34; }
+.aid__tour-frame iframe { display: block; width: 100%; height: clamp(520px, 72vh, 780px); border: 0; }
+.aid__tour-frame figcaption { padding: 12px 18px 14px; font: 500 13px/1.5 var(--sans); color: #c9ced8; background: #15151d; }
+@media (max-width: 720px) {
+  .aid__tour-frame iframe { height: 68vh; min-height: 420px; }
+}
+
 .aid__roles { margin: 10px 0 14px 1.2em; padding: 0; list-style: disc; }
 .aid__roles li { font: 500 16px/1.5 var(--sans); color: var(--ink); margin-bottom: 6px; }
 .aid__roles b { color: var(--primary); }
